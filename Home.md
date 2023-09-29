@@ -1,4 +1,6 @@
-#[[TINF22F_Team4_EDZ_Viewer_and_Converter](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter)](https://github.com/JoTec2002/TINF21C_AAS_Management/wiki#welcome-to-the-tinf21c_aas_management-wiki)
+# Welcome to the TINF21C_AAS_Management wiki!
+# About
+
 „EDZ“ bzw. „EDA“ sind proprietäre Dateiformate der Fa. EPLAN für ECAD-Komponentenmodelle. Viele Komponentenanbieter der Automatisierungstechnik veröffentlichen zu Ihren Produkten sogenannte EPLAN-Makros im EDZ- bzw. EDA-Format [1][2]. Im Rahmen des Projekts soll ein Angular-Frontend entwickelt werden, mit dem EDZ-Dateien geöffnet und deren Inhalte optisch ansprechend aufbereitet dargestellt werden, ähnlich wie im EPLAN-Dataportal [1]:
 
 ![](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/wiki/Wiki.png)  
