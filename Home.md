@@ -10,14 +10,14 @@ Da dieser funktional limitierte Standard im Kontext der Industrie 4.0-Initiative
 
 Folgende Teilaufgaben müssen im Wesentlichen bearbeitet werden:
 
-	Analyse der EDZ-Package-Inhalte (insb. manufacturer.xml, part.xml, EMA-Datei)
-	Entwurf eines Usability-Konzepts für die GUI
-	Definition einer REST-API
-	Implementierung und Test der Funktionalität
-	Definieren von Übersetzungsregeln in das AAS und AML-Format
-	Implementierung der Abspeicherung als AMLX-Package
-	Eine ansprechende Online-Benutzerdokumentation mit mkDocs ist zu erstellen.
-	Hosting der Funktionalität im Github-Projekt
+- Analyse der EDZ-Package-Inhalte (insb. manufacturer.xml, part.xml, EMA-Datei)
+- Entwurf eines Usability-Konzepts für die GUI
+- Definition einer REST-API
+- Implementierung und Test der Funktionalität
+- Definieren von Übersetzungsregeln in das AAS und AML-Format
+- Implementierung der Abspeicherung als AMLX-Package
+- Eine ansprechende Online-Benutzerdokumentation mit mkDocs ist zu erstellen.
+- Hosting der Funktionalität im Github-Projekt
 
 
 [1] [EPLAN Data Portal - MURR.4000-73000-0180000](https://dataportal.eplan.com/part-details/Murrelektronik/MURR.4000-73000-0180000/id-1179345?manufacturer=MURR&page=1&data-types=logic_macro&search=MURR.7000&eplan-data-standard=v1.0) 
