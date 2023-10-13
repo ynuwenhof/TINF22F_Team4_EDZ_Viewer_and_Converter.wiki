@@ -73,6 +73,7 @@ The converted AAS(X) and AML files shall be downloadable. The downloaded file sh
 The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
 
 ### 4.6 /EDZVC-REQ6/ Error Display
+The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
 ## 5. Product Data
 
