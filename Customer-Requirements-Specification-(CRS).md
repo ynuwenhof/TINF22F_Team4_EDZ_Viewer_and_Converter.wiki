@@ -48,12 +48,12 @@ This goal description serves as a guideline for the project, ensuring that all r
 ## 3. Product usage
 
 ## 4. Features
-## 4.1 /EDZVC-REQ1/ 
-## 4.2 /EDZVC-REQ2/ 
-## 4.3 /EDZVC-REQ3/ 
-## 4.4 /EDZVC-REQ4/ 
-## 4.5 /EDZVC-REQ5/ 
-## 4.6 /EDZVC-REQ6/ 
+### 4.1 /EDZVC-REQ1/ 
+### 4.2 /EDZVC-REQ2/ 
+### 4.3 /EDZVC-REQ3/ 
+### 4.4 /EDZVC-REQ4/ 
+### 4.5 /EDZVC-REQ5/ 
+### 4.6 /EDZVC-REQ6/ 
 
 ## 5. Product data
 
