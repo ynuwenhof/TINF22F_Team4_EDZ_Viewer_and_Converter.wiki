@@ -9,9 +9,6 @@
 - [7. User group](#7-user-group)
 - [8. References](#8-references)
 
-https://ecotrust-canada.github.io/markdown-toc/
-
-
 ## Version history
 
 ## 1. Goal
