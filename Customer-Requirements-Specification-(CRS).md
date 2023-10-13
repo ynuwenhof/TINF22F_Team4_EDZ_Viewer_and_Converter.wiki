@@ -1,5 +1,3 @@
-[Customer Requirements Specification (Lastenheft)](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/wiki/Customer-Requirements-Specification-%28CRS%29/)
-
 # Table of content
 
 # Version history
