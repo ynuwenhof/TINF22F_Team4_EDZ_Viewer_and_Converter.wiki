@@ -25,29 +25,30 @@ The aim of this project is to develop an EDZ Viewer and Converter that allows th
 
 ### Main Project Objectives:
 
-#### 1.1 Analysis of EDZ Package Contents:
+#### 1.1 Analysis of EDZ Package Contents
 This involves examining files such as manufacturer.xml, part.xml, and EMA files to gain a comprehensive understanding of their content.
 
-#### 1.2 Design of a Usability Concept for the GUI:
+#### 1.2 Design of a Usability Concept for the GUI
 Designing a user-friendly graphical user interface that enables users to easily open and visualize EDZ files.
 
-#### 1.3 Definition of a REST API:
+#### 1.3 Definition of a REST API
 The definition of a RESTful API facilitates seamless communication between different components of the system.
 
-#### 1.4 Implementation and Testing of Functionality:
+#### 1.4 Implementation and Testing of Functionality
 Implementation of functions that allow users to view EDZ files and convert them into the AASX format. This requires extensive testing to ensure reliability.
 
-#### 1.5 Definition of Translation Rules into AAS and AML Format:
+#### 1.5 Definition of Translation Rules into AAS and AML Format
 Establishing clear translation rules to make the conversion from EDZ to AAS and AML formats precise and consistent.
 
-#### 1.6 Implementation of Storage as AMLX Package:
+#### 1.6 Implementation of Storage as AMLX Package
 Development of a mechanism to store the converted data in AMLX package format.
 
-#### 1.7 Creation of an Informative Online User Documentation with mkDocs:
+#### 1.7 Creation of an Informative Online User Documentation with mkDocs
 To assist users in using the tool, a detailed online user documentation is created using mkDocs.
 
-#### 1.8 Hosting of Functionality within the Github Project:
+#### 1.8 Hosting of Functionality within the Github Project
 The functionality is integrated into the Github project and hosted for easy access by developers and stakeholders.
+
 
 
 This goal description serves as a guideline for the project, ensuring that all relevant tasks are carefully planned and executed.
