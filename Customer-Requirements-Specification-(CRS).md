@@ -1,3 +1,11 @@
+## Changelog
+
+| Version  | Date | Author  | Comment |
+| ------------- | ------------- | ------------- | ------------- |
+| 0.1  | 13.10.2023  | Fabian Sigmund | Created, first draft  |
+| 0.2  | 13.10.2023  | Mustafa Sahin  | Added structure and headings |
+
+
 ## Table of contents
 
 - [1. Goal](#1-goal)
@@ -9,7 +17,7 @@
 - [7. User group](#7-user-group)
 - [8. References](#8-references)
 
-## Version history
+
 
 ## 1. Goal
 
