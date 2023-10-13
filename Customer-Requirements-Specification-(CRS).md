@@ -1,7 +1,5 @@
 ## Table of contents
 
-- [Table of content](#table-of-content)
-- [Version history](#version-history)
 - [1. Goal](#1-goal)
 - [2. Product environment](#2-product-environment)
 - [3. Product usage](#3-product-usage)
