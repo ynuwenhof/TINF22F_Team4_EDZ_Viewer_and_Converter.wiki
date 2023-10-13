@@ -43,22 +43,22 @@ The functionality is integrated into the Github project and hosted for easy acce
 
 This goal description serves as a guideline for the project, ensuring that all relevant tasks are carefully planned and executed.
 
-## 2. Product environment
+## 2. Product Environment
 
-## 3. Product usage
+## 3. Product Usage
 
 ## 4. Features
-### 4.1 /EDZVC-REQ1/ 
-### 4.2 /EDZVC-REQ2/ 
-### 4.3 /EDZVC-REQ3/ 
-### 4.4 /EDZVC-REQ4/ 
-### 4.5 /EDZVC-REQ5/ 
-### 4.6 /EDZVC-REQ6/ 
+### 4.1 /EDZVC-REQ1/ Default Landing Page - GUI Components
+### 4.2 /EDZVC-REQ2/ Analysis and Viewer of EDZ Contents
+### 4.3 /EDZVC-REQ3/ Converting EDZ Files to the AASX Format
+### 4.4 /EDZVC-REQ4/ Storage of Converted AMLX Files
+### 4.5 /EDZVC-REQ5/ REST-API Support
+### 4.6 /EDZVC-REQ6/ Error Display
 
-## 5. Product data
+## 5. Product Data
 
 ## 6. Other Product Characteristics
 
-## 7. User group
+## 7. User Group
 
 ## 8. References
