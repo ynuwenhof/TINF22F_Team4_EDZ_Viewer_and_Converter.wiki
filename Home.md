@@ -6,11 +6,16 @@ This project was created as part of the "Software Engineering" course at Baden-W
 
 ## Goals
 
-1. Creating a Customer Relationship Specification (CRS), Software Requirements Specification (SRS) and Business Case (BC)
-2. Creating a prototype of the EDZ Viewer and Converter
-3. Design and implementation of a graphical GUI with with an emphasis on user-friendliness
-4. Testing of the software
-5. Creating a detailed user documentation
+The aim of this project is to develop an EDZ Viewer and Converter that allows the visualization of proprietary EDZ file formats from EPLAN for ECAD component models and their conversion into the AASX format. This task is of great significance in the context of Industry 4.0 initiatives as the AAS format is increasingly replacing the standard.
+
+1. Analysis of EDZ Package Contents
+2. Design of a Usability Concept for the GUI
+3. Definition of a REST API
+4. Implementation and Testing of Functionality
+5. Definition of Translation Rules into AAS and AML Format
+6. Implementation of Storage as AMLX Package
+7. Creation of an Informative Online User Documentation
+8. Hosting of Functionality within the Github Project
 
 ## Design and Software development by
 
