@@ -3,7 +3,7 @@
 | Version  | Date | Author  | Comment |
 | ------------- | ------------- | ------------- | ------------- |
 | 0.1  | 13.10.2023  | Fabian Sigmund | Created, first draft  |
-| 0.2  | 13.10.2023  | Mustafa Sahin  | Added structure and headings |
+| 0.2  | 13.10.2023  | Mustafa Sahin  | Added structure and headlines |
 
 
 ## Table of contents
@@ -56,11 +56,22 @@ This goal description serves as a guideline for the project, ensuring that all r
 ## 3. Product Usage
 
 ## 4. Features
+
 ### 4.1 /EDZVC-REQ1/ Default Landing Page - GUI Components
+The webpage shall display a graphical user interface (GUI) to the user. This GUI must display every function provided to the user in a simple and intuitive way to ensure user-friendliness. It will be the only way to interact with the application.
+
 ### 4.2 /EDZVC-REQ2/ Analysis and Viewer of EDZ Contents
-### 4.3 /EDZVC-REQ3/ Converting EDZ Files to the AASX Format
+The web application shall have an analysis function to view and list detailed information about the Contents of the EDZ file. The focus is on the manufacturer.xml, part.xml, and EMA files to gain a comprehensive understanding of their content.
+
+### 4.3 /EDZVC-REQ3/ Converting EDZ Files to the AAS(X) and AML Format
+Establishing clear translation rules to make the conversion from EDZ to AAS(X) and AML formats precise and consistent.
+
 ### 4.4 /EDZVC-REQ4/ Storage of Converted AMLX Files
+The converted AAS(X) and AML files shall be downloadable. The downloaded file shall combine the converted fules into one AMLX file.
+
 ### 4.5 /EDZVC-REQ5/ REST-API Support
+The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
+
 ### 4.6 /EDZVC-REQ6/ Error Display
 
 ## 5. Product Data
