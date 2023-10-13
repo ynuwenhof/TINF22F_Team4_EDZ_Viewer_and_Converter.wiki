@@ -6,6 +6,11 @@ This project was created as part of the "Software Engineering" course at Baden-W
 
 ## Goals
 
+1. Creating a Customer Relationship Specification (CRS), Software Requirements Specification (SRS) an Business Case (BC)
+2. Creating a prototype of the EDZ Viewer and Converter
+3. Design and implementation of a graphical GUI with with an emphasis on user-friendliness
+4. Testing of the software
+5. Creating a detailed user documentation
 
 ## Design and Software development by
 
