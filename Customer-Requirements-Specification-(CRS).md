@@ -67,7 +67,7 @@ The web application shall have an analysis function to view and list detailed in
 Establishing clear translation rules to make the conversion from EDZ to AAS(X) and AML formats precise and consistent.
 
 ### 4.4 /EDZVC-REQ4/ Storage of Converted AMLX Files
-The converted AAS(X) and AML files shall be downloadable. The downloaded file shall combine the converted fules into one AMLX file.
+The converted AAS(X) and AML files shall be downloadable. The downloaded file shall combine the converted files into one AMLX file.
 
 ### 4.5 /EDZVC-REQ5/ REST-API Support
 The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
