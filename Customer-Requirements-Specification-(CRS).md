@@ -76,6 +76,10 @@ The software shall support the V3 Rest-API spezified in https://v3.admin-shell-i
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
 ## 5. Product Data
+The following lists the data structures of the web application.
+
+### 5.1 /EDZVC-REQ7/ MongoDB Integration
+The web application should enable persistent data storage with MongoDB as the database management system used.
 
 ## 6. Other Product Characteristics
 
