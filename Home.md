@@ -1,8 +1,5 @@
 # Welcome to the TINF21C_AAS_Management wiki!
 
-**//TODO aus Text folgende Punkte ableiten:**
-# About
-# Goals
 
 „EDZ“ bzw. „EDA“ sind proprietäre Dateiformate der Fa. EPLAN für ECAD-Komponentenmodelle. Viele Komponentenanbieter der Automatisierungstechnik veröffentlichen zu Ihren Produkten sogenannte EPLAN-Makros im EDZ- bzw. EDA-Format [1][2]. Im Rahmen des Projekts soll ein Angular-Frontend entwickelt werden, mit dem EDZ-Dateien geöffnet und deren Inhalte optisch ansprechend aufbereitet dargestellt werden, ähnlich wie im EPLAN-Dataportal [1]:
 
