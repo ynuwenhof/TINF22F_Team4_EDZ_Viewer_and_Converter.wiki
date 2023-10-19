@@ -21,13 +21,13 @@ The aim of this project is to develop an EDZ Viewer and Converter that allows th
 
 The "EDZ Viewer and Converter" project will thrive in a well-defined product environment tailored to its specific requirements. This multifaceted environment accommodates several key components:
 
-### React Development:
+#### React Development:
 The project's core development framework is React, known for its versatility and efficiency in building user interfaces. The utilization of React ensures a dynamic and responsive user experience.
 
-### Secure Website with HTTPS:
+#### Secure Website with HTTPS:
 Security is paramount in the product environment. The project entails the creation of a website that will be secured with HTTPS (Hypertext Transfer Protocol Secure). This encryption protocol ensures data integrity and user privacy, fostering trust among users.
 
-### REST API Integration:
+#### REST API Integration:
 In anticipation of potential interactions with external systems and data sources, the product environment is designed to include a REST API interface. This interface will facilitate seamless communication, allowing the "EDZ Viewer and Converter" to exchange data with external services and components.
 
 ## Design and Software development by
