@@ -11,6 +11,9 @@ The EDZ Viewer and Converter is driven by a dual purpose: to enhance the usabili
 | Enhanced Collaboration              | Improved usability and AASX compatibility promote smoother collaboration among team members, departments, and organizations, fostering innovation and efficiency. |
 | Data Integrity                      | The conversion process maintains data integrity during the transition from EDZ to AASX, reducing the risk of data loss or corruption.                                              |
 
+## Expected restrictions and risks
+While the project aims to be completed on time, it is important to acknowledge potential risks and restrictions. One key risk is the complexity of EDZ file formats, which may lead to unforeseen technical challenges during the development and implementation phases. Additionally, the availability of key team members is a potential restriction as they may have other commitments or unexpected disruptions, such as urgent projects from their employers or unforeseen personal events. These factors could impact the project timeline and may require contingency plans to address any delays. Furthermore, post-implementation, ongoing maintenance and updates may be necessary to address any remaining bugs or unforeseen issues, which should be factored into the project plan.
+
 ## Costs
 The costs are divided in several categories:
  - Project Analysis: The estimation for project analysis, which includes determining the current project scope and identifying potential improvements, is approximately $8,500. These analyses will be used to present a solution to the customer via a prototype.
