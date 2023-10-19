@@ -17,12 +17,12 @@ The aim of this project is to develop an EDZ Viewer and Converter that allows th
 7. Creation of an Informative Online User Documentation
 8. Hosting of Functionality within the Github Project
 
-## Product environnement
+## Product Environnement
 
 The "EDZ Viewer and Converter" project will thrive in a well-defined product environment tailored to its specific requirements. This multifaceted environment accommodates several key components:
 
-#### React Development:
-The project's core development framework is React, known for its versatility and efficiency in building user interfaces. The utilization of React ensures a dynamic and responsive user experience.
+#### Angular Development:
+The project's core development framework is Angular, known for its robust capabilities in building dynamic and feature-rich web applications. Utilizing Angular ensures a high level of modularity and maintainability.
 
 #### Secure Website with HTTPS:
 Security is paramount in the product environment. The project entails the creation of a website that will be secured with HTTPS (Hypertext Transfer Protocol Secure). This encryption protocol ensures data integrity and user privacy, fostering trust among users.
