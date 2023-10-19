@@ -53,7 +53,7 @@ The functionality is integrated into the Github project and hosted for easy acce
 
 This goal description serves as a guideline for the project, ensuring that all relevant tasks are carefully planned and executed.
 
-## Product Environment
+## 2. Product Environment
 
 The "EDZ Viewer and Converter" project will thrive in a well-defined product environment tailored to its specific requirements. This multifaceted environment accommodates several key components:
 
