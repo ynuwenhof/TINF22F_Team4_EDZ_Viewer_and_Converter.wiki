@@ -1,10 +1,11 @@
 ## Changelog
 
-| Version  | Date | Author  | Comment |
-| ------------- | ------------- | ------------- | ------------- |
-| 0.1  | 13.10.2023  | Fabian Sigmund | Created, first draft  |
-| 0.2  | 13.10.2023  | Mustafa Sahin  | Added structure and headlines |
-| 0.3  | 19.10.2023  | Mustafa Sahin  | Added Goals and Product Environment |
+| Version | Date        | Author          | Comment                             |
+|---------|-------------|-----------------|-------------------------------------|
+| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                |
+| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines       |
+| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment |
+| 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                      |
 
 
 ## Table of contents
