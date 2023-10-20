@@ -120,9 +120,7 @@ The web application should enable persistent data storage with MongoDB as the da
 
 ### 6.1 /EDZVC-NF1/ Optimization
 
-The website needs to be fine-tuned for optimal user experience, focusing on reducing TCP connection time, Time to First Byte (TTFB), and overall page load duration. As per a 2023 Statista survey, it's crucial to ensure that the page loads within 4 seconds, as going beyond this threshold results in a significant rise in bounce rates[1].
-
-[1] [2023 Statista survey](https://www.statista.com/statistics/276115/user-patience-with-website-loading-speeds-on-mobile-phones/)
+The website needs to be fine-tuned for optimal user experience, focusing on reducing TCP connection time, Time to First Byte (TTFB), and overall page load duration. As per a [2023 Statista survey](https://www.statista.com/statistics/276115/user-patience-with-website-loading-speeds-on-mobile-phones/), it's crucial to ensure that the page loads within 4 seconds, as going beyond this threshold results in a significant rise in bounce rates.
 
 ## 7. User Group
 
