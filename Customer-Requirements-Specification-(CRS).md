@@ -1,13 +1,14 @@
 ## Changelog
 
-| Version | Date        | Author          | Comment                                                 |
-|---------|-------------|-----------------|---------------------------------------------------------|
-| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                                    |
-| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                           |
-| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                     |
-| 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                          |
-| 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic  |
-| 0.5.1   | 20.12.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic |
+| Version | Date        | Author          | Comment                                                   |
+|---------|-------------|-----------------|-----------------------------------------------------------|
+| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                                      |
+| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                             |
+| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                       |
+| 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                            |
+| 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic    |
+| 0.5.1   | 20.12.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic   |
+| 0.5.2   | 20.12.2023  | Yannic Nuwenhof | Add browser support non-functional product characteristic |
 
 
 ## Table of contents
@@ -126,6 +127,10 @@ The website needs to be fine-tuned for optimal user experience, focusing on redu
 ### 6.2 /EDZVC-NF2/ Accessibility
 
 The user interface must be inclusive, ensuring accessibility for individuals with physical disabilities, situational limitations, and socio-economic constraints on bandwidth and speed when interacting with the website. The Chrome DevTools can be leveraged, specifically the Lighthouse tool, to conduct audits and pinpoint common accessibility issues.
+
+### 6.3 /EDZVC-NF3/ Browser Support
+
+The website's design and functionality should be crafted to accommodate a wide spectrum of contemporary web browsers, thereby offering a seamless and uniform user experience, regardless of the specific browser engine being utilized by visitors.
 
 ## 7. User Group
 
