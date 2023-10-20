@@ -11,6 +11,7 @@
 | 0.5.2   | 20.10.2023  | Yannic Nuwenhof | Add browser support non-functional product characteristic |
 | 0.5.3   | 20.10.2023  | Yannic Nuwenhof | Add project license non-functional product characteristic |
 | 0.6     | 20.10.2023  | Yannic Nuwenhof | Add user group customer requirements specification        |
+| 0.7     | 20.10.2023  | Yannic Nuwenhof | Remove reference section                                  |
 
 
 ## Table of contents
@@ -22,7 +23,6 @@
 - [5. Product data](#5-product-data)
 - [6. Other Product Characteristics](#6-other-product-characteristics)
 - [7. User group](#7-user-group)
-- [8. References](#8-references)
 
 
 
