@@ -1,12 +1,13 @@
 ## Changelog
 
-| Version | Date        | Author          | Comment                                                |
-|---------|-------------|-----------------|--------------------------------------------------------|
-| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                                   |
-| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                          |
-| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                    |
-| 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                         |
-| 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic |
+| Version | Date        | Author          | Comment                                                 |
+|---------|-------------|-----------------|---------------------------------------------------------|
+| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                                    |
+| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                           |
+| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                     |
+| 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                          |
+| 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic  |
+| 0.5.1   | 20.12.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic |
 
 
 ## Table of contents
@@ -121,6 +122,10 @@ The web application should enable persistent data storage with MongoDB as the da
 ### 6.1 /EDZVC-NF1/ Optimization
 
 The website needs to be fine-tuned for optimal user experience, focusing on reducing TCP connection time, Time to First Byte (TTFB), and overall page load duration. As per a [2023 Statista survey](https://www.statista.com/statistics/276115/user-patience-with-website-loading-speeds-on-mobile-phones/), it's crucial to ensure that the page loads within 4 seconds, as going beyond this threshold results in a significant rise in bounce rates.
+
+### 6.2 /EDZVC-NF2/ Accessibility
+
+The user interface must be inclusive, ensuring accessibility for individuals with physical disabilities, situational limitations, and socio-economic constraints on bandwidth and speed when interacting with the website. The Chrome DevTools can be leveraged, specifically the Lighthouse tool, to conduct audits and pinpoint common accessibility issues.
 
 ## 7. User Group
 
