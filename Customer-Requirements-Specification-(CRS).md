@@ -2,9 +2,9 @@
 
 | Version | Date        | Author          | Comment                                                   |
 |---------|-------------|-----------------|-----------------------------------------------------------|
-| 0.1     | 13.10.2023  | Fabian Sigmund  | Created, first draft                                      |
-| 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                             |
-| 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                       |
+| 0.1     | 13.10.2023  | Fabian Sigmund  | Create first draft                                        |
+| 0.2     | 13.10.2023  | Mustafa Sahin   | Add structure and headlines                               |
+| 0.3     | 19.10.2023  | Mustafa Sahin   | Add goals and product environment                         |
 | 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                            |
 | 0.5     | 20.10.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic    |
 | 0.5.1   | 20.10.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic   |
