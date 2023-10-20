@@ -9,6 +9,7 @@
 | 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic    |
 | 0.5.1   | 20.12.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic   |
 | 0.5.2   | 20.12.2023  | Yannic Nuwenhof | Add browser support non-functional product characteristic |
+| 0.5.3   | 20.12.2023  | Yannic Nuwenhof | Add project license non-functional product characteristic |
 
 
 ## Table of contents
@@ -131,6 +132,10 @@ The user interface must be inclusive, ensuring accessibility for individuals wit
 ### 6.3 /EDZVC-NF3/ Browser Support
 
 The website's design and functionality should be crafted to accommodate a wide spectrum of contemporary web browsers, thereby offering a seamless and uniform user experience, regardless of the specific browser engine being utilized by visitors.
+
+### 6.4 /EDZVC-NF4/ Project License
+
+The project and all associated tools should adopt a permissive software license, imposing minimal constraints on the software's usage. The preferred license for this project stack is the [MIT](https://opensource.org/license/mit/) license, renowned as one of the most widely accepted permissive software licenses in use today.
 
 ## 7. User Group
 
