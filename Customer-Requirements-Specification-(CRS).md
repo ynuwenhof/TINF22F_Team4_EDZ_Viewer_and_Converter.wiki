@@ -6,10 +6,11 @@
 | 0.2     | 13.10.2023  | Mustafa Sahin   | Added structure and headlines                             |
 | 0.3     | 19.10.2023  | Mustafa Sahin   | Added Goals and Product Environment                       |
 | 0.4     | 20.10.2023  | Yannic Nuwenhof | Fix formatting                                            |
-| 0.5     | 20.12.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic    |
-| 0.5.1   | 20.12.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic   |
-| 0.5.2   | 20.12.2023  | Yannic Nuwenhof | Add browser support non-functional product characteristic |
-| 0.5.3   | 20.12.2023  | Yannic Nuwenhof | Add project license non-functional product characteristic |
+| 0.5     | 20.10.2023  | Yannic Nuwenhof | Add optimization non-functional product characteristic    |
+| 0.5.1   | 20.10.2023  | Yannic Nuwenhof | Add accessibility non-functional product characteristic   |
+| 0.5.2   | 20.10.2023  | Yannic Nuwenhof | Add browser support non-functional product characteristic |
+| 0.5.3   | 20.10.2023  | Yannic Nuwenhof | Add project license non-functional product characteristic |
+| 0.6     | 20.10.2023  | Yannic Nuwenhof | Add user group customer requirements specification        |
 
 
 ## Table of contents
@@ -140,5 +141,7 @@ The website's design and functionality should be crafted to accommodate a wide s
 The project and all associated tools should adopt a permissive software license, imposing minimal constraints on the software's usage. The preferred license for this project stack is the [MIT](https://opensource.org/license/mit/) license, renowned as one of the most widely accepted permissive software licenses in use today.
 
 ## 7. User Group
+
+The user group embraces inclusivity as its core principle, extending membership solely on the basis of individuals' professional backgrounds, their depth of knowledge within the specific subject area, and their technical proficiency. This approach ensures that a diverse community of users, united by their shared passion and competence, contributes to the vibrant exchange of ideas and knowledge within the group, fostering a rich and collaborative environment.
 
 ## 8. References
