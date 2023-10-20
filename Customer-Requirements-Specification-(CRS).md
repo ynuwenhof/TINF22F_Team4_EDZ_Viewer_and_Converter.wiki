@@ -143,5 +143,3 @@ The project and all associated tools should adopt a permissive software license,
 ## 7. User Group
 
 The user group embraces inclusivity as its core principle, extending membership solely on the basis of individuals' professional backgrounds, their depth of knowledge within the specific subject area, and their technical proficiency. This approach ensures that a diverse community of users, united by their shared passion and competence, contributes to the vibrant exchange of ideas and knowledge within the group, fostering a rich and collaborative environment.
-
-## 8. References
