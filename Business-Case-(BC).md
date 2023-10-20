@@ -5,6 +5,7 @@
 | 0.1     | 13.10.2023  | Yannic Nuwenhof | Created, first draft                                                               |
 | 0.2     | 19.10.2023  | Rico Scholz     | Added costs and offer                                                              |
 | 0.3     | 19.10.2023  | Zhouyi Xu       | Added purpose and Scope, value for the customer and xpected restrictions and risks |
+| 0.4     | 20.10.2023  | Zhouyi Xu       | Added changelog                                                                    |
 
 ## Purpose and Scope
 The EDZ Viewer and Converter is driven by a dual purpose: to enhance the usability of proprietary EDZ file formats used in ECAD component models within the EPLAN ecosystem and to facilitate the transition to the AASX format, aligning with the evolving Industry 4.0 standards. The project's scope includes the development of a user-friendly EDZ Viewer, comprehensive concept development, and implementation. Notably, it will also feature a vital EDZ to AASX conversion capability, enabling compatibility with the emerging industry standard. To ensure quality and usability, the project will undergo tests and include a documentation. Overall, it plays a crucial role in advancing ECAD component model management and contributing to the broader industry-wide shift towards Industry 4.0 compliance.
