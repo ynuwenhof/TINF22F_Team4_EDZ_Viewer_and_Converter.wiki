@@ -1,10 +1,10 @@
 ## Changelog
 
-| Version | Date        | Author          | Comment                                                |
-|---------|-------------|-----------------|--------------------------------------------------------|
-| 0.1     | 13.10.2023  | Yannic Nuwenhof | Created, first draft                                   |
-| 0.2     | 19.10.2023  | Rico Scholz     | Added costs and offer                                  |
-| 0.3     | 19.10.2023  | Yannic Nuwenhof | Added purpose and Scope, value for the customer and xpected restrictions and risks|
+| Version | Date        | Author          | Comment                                                                            |
+|---------|-------------|-----------------|------------------------------------------------------------------------------------| 
+| 0.1     | 13.10.2023  | Yannic Nuwenhof | Created, first draft                                                               |
+| 0.2     | 19.10.2023  | Rico Scholz     | Added costs and offer                                                              |
+| 0.3     | 19.10.2023  | Yannic Nuwenhof | Added purpose and Scope, value for the customer and xpected restrictions and risks |
 
 ## Purpose and Scope
 The EDZ Viewer and Converter is driven by a dual purpose: to enhance the usability of proprietary EDZ file formats used in ECAD component models within the EPLAN ecosystem and to facilitate the transition to the AASX format, aligning with the evolving Industry 4.0 standards. The project's scope includes the development of a user-friendly EDZ Viewer, comprehensive concept development, and implementation. Notably, it will also feature a vital EDZ to AASX conversion capability, enabling compatibility with the emerging industry standard. To ensure quality and usability, the project will undergo tests and include a documentation. Overall, it plays a crucial role in advancing ECAD component model management and contributing to the broader industry-wide shift towards Industry 4.0 compliance.
@@ -12,7 +12,8 @@ The EDZ Viewer and Converter is driven by a dual purpose: to enhance the usabili
 ## Value for the customer
 | Value                  | Description                       |                                                                  
 |------------------------|-----------------------------------|
-| Improved Usability     | Enhanced user-friendliness for easier visualization and management of ECAD component models, leading to increased efficiency.|
+| Improved Usability     | Enhanced user-friendliness for easier visualization and management of ECAD component models, leading to increased 
+                           efficiency.|
 | Interoperability       | Conversion feature allows transitioning from proprietary EDZ formats to AASX standard, promoting compatibility with the industry's standards and enhancing integration.|
 | Cost Reduction         | Simplifies ECAD component model management, reducing costs associated with maintaining and updating legacy EDZ file formats.|
 | Time Savings           | User-friendly interface and conversion capabilities significantly reduce the time required for EDZ file-related tasks, saving time and resources.|
