@@ -24,30 +24,38 @@
 
 The aim of this project is to develop an EDZ Viewer and Converter that allows the visualization of proprietary EDZ file formats from EPLAN for ECAD component models and their conversion into the AASX format. This task is of great significance in the context of Industry 4.0 initiatives as the AAS format is increasingly replacing the standard.
 
-### Main Project Objectives:
+### Main Project Objectives
 
 #### 1.1 Analysis of EDZ Package Contents
+
 This involves examining files such as manufacturer.xml, part.xml, and EMA files to gain a comprehensive understanding of their content.
 
 #### 1.2 Design of a Usability Concept for the GUI
+
 Designing a user-friendly graphical user interface that enables users to easily open and visualize EDZ files.
 
 #### 1.3 Definition of a REST API
+
 The definition of a RESTful API facilitates seamless communication between different components of the system.
 
 #### 1.4 Implementation and Testing of Functionality
+
 Implementation of functions that allow users to view EDZ files and convert them into the AASX format. This requires extensive testing to ensure reliability.
 
 #### 1.5 Definition of Translation Rules into AAS and AML Format
+
 Establishing clear translation rules to make the conversion from EDZ to AAS and AML formats precise and consistent.
 
 #### 1.6 Implementation of Storage as AMLX Package
+
 Development of a mechanism to store the converted data in AMLX package format.
 
 #### 1.7 Creation of an Informative Online User Documentation with mkDocs
+
 To assist users in using the tool, a detailed online user documentation is created using mkDocs.
 
 #### 1.8 Hosting of Functionality within the Github Project
+
 The functionality is integrated into the Github project and hosted for easy access by developers and stakeholders.
 
 
@@ -58,13 +66,16 @@ This goal description serves as a guideline for the project, ensuring that all r
 
 The "EDZ Viewer and Converter" project will thrive in a well-defined product environment tailored to its specific requirements. This multifaceted environment accommodates several key components:
 
-#### Angular Development:
+#### Angular Development
+
 The project's core development framework is Angular, known for its robust capabilities in building dynamic and feature-rich web applications. Utilizing Angular ensures a high level of modularity and maintainability.
 
-#### Secure Website with HTTPS:
+#### Secure Website with HTTPS
+
 Security is paramount in the product environment. The project entails the creation of a website that will be secured with HTTPS (Hypertext Transfer Protocol Secure). This encryption protocol ensures data integrity and user privacy, fostering trust among users.
 
-#### REST API Integration:
+#### REST API Integration
+
 In anticipation of potential interactions with external systems and data sources, the product environment is designed to include a REST API interface. This interface will facilitate seamless communication, allowing the "EDZ Viewer and Converter" to exchange data with external services and components.
 
 ## 3. Product Usage
@@ -72,27 +83,35 @@ In anticipation of potential interactions with external systems and data sources
 ## 4. Features
 
 ### 4.1 /EDZVC-REQ1/ Default Landing Page - GUI Components
+
 The webpage shall display a graphical user interface (GUI) to the user. This GUI must display every function provided to the user in a simple and intuitive way to ensure user-friendliness. It will be the only way to interact with the application.
 
 ### 4.2 /EDZVC-REQ2/ Analysis and Viewer of EDZ Contents
+
 The web application shall have an analysis function to view and list detailed information about the Contents of the EDZ file. The focus is on the manufacturer.xml, part.xml, and EMA files to gain a comprehensive understanding of their content.
 
 ### 4.3 /EDZVC-REQ3/ Converting EDZ Files to the AAS(X) and AML Format
+
 Establishing clear translation rules to make the conversion from EDZ to AAS(X) and AML formats precise and consistent.
 
 ### 4.4 /EDZVC-REQ4/ Storage of Converted AMLX Files
+
 The converted AAS(X) and AML files shall be downloadable. The downloaded file shall combine the converted files into one AMLX file.
 
 ### 4.5 /EDZVC-REQ5/ REST-API Support
+
 The software shall support the V3 Rest-API spezified in https://v3.admin-shell-io.com/swagger/index.html standard for communication between the client and database system.
 
 ### 4.6 /EDZVC-REQ6/ Error Display
+
 The software should check whether an error has occurred. If an error occurs, the user should receive an easily readable and understandable error message.
 
 ## 5. Product Data
+
 The following lists the data structures of the web application.
 
 ### 5.1 /EDZVC-REQ7/ MongoDB Integration
+
 The web application should enable persistent data storage with MongoDB as the database management system used.
 
 ## 6. Other Product Characteristics
