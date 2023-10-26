@@ -12,6 +12,8 @@
 | 0.5.3   | 20.10.2023  | Yannic Nuwenhof | Add project license non-functional product characteristic |
 | 0.6     | 20.10.2023  | Yannic Nuwenhof | Add user group customer requirements specification        |
 | 0.7     | 20.10.2023  | Yannic Nuwenhof | Remove reference section                                  |
+| 0.8     | 20.10.2023  | Fabian Sigmund  | Add Product Data                                          |
+| 0.9     | 20.10.2023  | Fabian Sigmund  | Add Features                                              |
 
 
 ## Table of contents
