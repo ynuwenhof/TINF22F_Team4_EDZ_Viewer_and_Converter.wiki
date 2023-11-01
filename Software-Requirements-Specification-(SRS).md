@@ -5,6 +5,7 @@
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
 | 0.2     | 01.11.2023  | Zhouyi Xu       | Add Product Requirements                                                          |
 | 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
+| 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
 
 
 ## Purpose
