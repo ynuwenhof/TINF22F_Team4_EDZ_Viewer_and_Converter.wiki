@@ -64,3 +64,5 @@ The application should run smoothly on any browser without requiring additional 
 ## Data Model
 
 ## Analysis of Existing Solutions
+
+No existing solutions were found for the conversion of EDZ files to AASX. The absence of comparable software or tools highlights the need to develop a new converter to fulfill this specific requirement.
