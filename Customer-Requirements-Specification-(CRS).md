@@ -14,7 +14,7 @@
 | 0.7     | 20.10.2023  | Yannic Nuwenhof | Add user group customer requirements specification        |
 | 0.8     | 20.10.2023  | Yannic Nuwenhof | Remove reference section                                  |
 | 0.9     | 20.10.2023  | Fabian Sigmund  | Add Product Data                                          |
-| 0.11    | 20.10.2023  | Fabian Sigmund  | Add Features                                              |
+| 0.10    | 20.10.2023  | Fabian Sigmund  | Add Features                                              |
 
 
 ## Table of contents
