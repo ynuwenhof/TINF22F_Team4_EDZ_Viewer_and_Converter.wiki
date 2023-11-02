@@ -56,3 +56,34 @@ The EDS.Part.EPLANAuxiliaryPart.propertydefinition.xml contains e. g. the follow
 
 ### Example Folder With EMA Files
 
+In this example the folder contains the following two EMA files:
+
+- 1.898.134 7000-88601-0000000.ema
+- 4.359.813 7000-88601-0000000_3D.ema
+
+The 1.898.134 7000-88601-0000000.ema contains e. g. the following data:
+
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<EplanPxfRoot Name="7000-88601-0000000" Type="WindowMacro" Version="2.9.15069" PxfVersion="1.23" SchemaVersion="1.7.15069" Source="" SourceProject="S:\EPLAN_P8\Projekte\MURR\2023030802-Murr-Makros.elk" Description="" ConfigurationFlags="8193" NumMainObjects="3" NumProjectSteps="3" NumMDSteps="0" Custompagescaleused="true" StreamSchema="EBitmap, ,2,1,2;EPosition3D, ,0,3,2;ERay3D, ,0,4,2;EStreamableVector, ,0,5,2;BaseTextLine@W3D, ,2,22,2;Box3d@W3D, ,0,23,2;DMNCDataSet, ,1,25,2;DMNCDataSetVector, ,1,26,2;Linetype@W3D, ,0,28,2;Color@W3D, ,0,29,2;Material@W3D, ,3,30,2;Mesh3d@W3D, ,8,32,2;Mesh3dX@W3D, ,2,33,2;MeshBox@W3D, ,5,34,2;MeshEdge3d@W3D, ,0,35,2;MeshFace3d@W3D, ,2,36,2;MeshPoint3d@W3D, ,1,37,2;MeshPolygon3d@W3D, ,1,38,2;MeshSimpleTextureTriangle3d@W3D, ,2,39,2;MeshSimpleTriangle3d@W3D, ,1,40,2;MeshText3dX@W3D, ,0,41,2;MeshTriangle3d@W3D, ,2,42,2;MeshTriangleFace3d@W3D, ,0,43,2;MeshTriangleFaceEdge3D@W3D, ,0,44,2;CTexture@W3D,W3dBaseGeometry,0,80,2;MeshMate@W3D,W3dMeshModeller,7,81,2;MeshMateFace@W3D,W3dMeshModeller,1,82,2;MeshMateGrid@W3D,W3dMeshModeller,8,83,2;MeshMateGridLine@W3D,W3dMeshModeller,1,84,2;MeshMateLine@W3D,W3dMeshModeller,1,85,2">
+ <EplPxfDir>
+  <EplPxfDirEntry MacroFuncType="1" VariantId="0"/>
+  <EplPxfDirEntry MacroFuncType="1" VariantId="1"/>
+  <EplPxfDirEntry MacroFuncType="6" VariantId="0"/>
+ </EplPxfDir>
+ <MacroVariant MacroFuncType="1" VariantId="0" ReferencePoint="36/256/0" Version="2.9.15069" PxfVersion="1.23" SchemaVersion="1.7.15069" Source="" SourceProject="S:\EPLAN_P8\Projekte\MURR\2023030802-Murr-Makros.elk" Description="" ConfigurationFlags="0" DocumentType="1" SelectionArea="20/260/112/208" Customgost="0">
+  <ESymLib Name="SPECIAL" ID="0"/>
+  <ESymLib Name="IEC_symbol" ID="1"/>
+  <ESymLib Name="IEC_single_symbol" ID="2"/>
+  <ESymLib Name="GRAPHICS" ID="3"/>
+  <ESymLib/>
+  <O76 Build="15069" A1="76/126980" A3="0" A13="0" A14="0" A1422="1" A1423="1" A1424="Sichtbare Kanten(DIN)" A1425="??_??@DXF- / DWG-Import;" A1426="1000" A1427="0" A1428="-5" A1429="0.5" A1430="-0" A1433="0" A1434="0" A1435="0">
+  <S54x1432 A961="2" A962="0" A963="0" A964="0" A965="0" A966="7" A967="0" A968="0" A969="0" A4000="100" A4001="0" A4013="0"/>
+  </O76>
+  <O76 Build="15069" A1="76/126981" A3="0" A13="0" A14="0" A1422="1" A1423="1" A1424="Sichtbare tangentiale Kanten(DIN)" A1425="??_??@DXF- / DWG-Import;" A1426="1001" A1427="0" A1428="-5" A1429="0.5" A1430="-0" A1433="0" A1434="0" A1435="0">
+  <S54x1432 A961="2" A962="0" A963="0" A964="0" A965="0" A966="7" A967="0" A968="0" A969="0" A4000="100" A4001="0" A4013="0"/>
+  </O76>
+
++1393 lines
+```
+
