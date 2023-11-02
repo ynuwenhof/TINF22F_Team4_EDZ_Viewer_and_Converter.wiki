@@ -1,0 +1,16 @@
+The EDZ Format, which can be opened like an ordanary .zip file, contains three parts:
+ - Folder with pictures
+ - Folder with XML files
+ - Folder with EMA files
+
+## Folder with pictures
+
+This folder contains one or more pictures of the component.
+
+## Folder with XML files
+
+This folder contains XML files that describe the properties of the given component.
+
+## Folder with EMA files
+
+This folder contains 
