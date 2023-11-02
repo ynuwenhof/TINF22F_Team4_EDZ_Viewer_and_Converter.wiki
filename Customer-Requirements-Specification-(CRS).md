@@ -15,6 +15,7 @@
 | 0.8     | 20.10.2023  | Yannic Nuwenhof | Remove reference section                                  |
 | 0.9     | 20.10.2023  | Fabian Sigmund  | Add Product Data                                          |
 | 0.10    | 20.10.2023  | Fabian Sigmund  | Add Features                                              |
+| 0.11    | 02.11.2023  | Mustafa Sahin   | Add Product Usage                                         |
 
 
 ## Table of contents
@@ -88,6 +89,25 @@ Security is paramount in the product environment. The project entails the creati
 In anticipation of potential interactions with external systems and data sources, the product environment is designed to include a REST API interface. This interface will facilitate seamless communication, allowing the "EDZ Viewer and Converter" to exchange data with external services and components.
 
 ## 3. Product Usage
+
+#### User Interfaces:
+The user interface of the software is designed user-friendly. It features a clean and self-explaining design, ensuring a smooth and intuitive experience. The design is recognizable, making it easy for users to navigate and interact with the software effortlessly.
+
+#### Functionality:
+The primary functionality of the software centers around three key features:
+##### Viewer: 
+Users can view the contents of .EDZ files comprehensively, allowing them to explore all the components contained within the files.
+##### Conversion and Download:
+A button allows users to initiate the conversion of .EDZ files into the .AASX format. Once the conversion is complete, users can conveniently download the resulting file.
+##### Server Selection:
+Users have the ability to modify or choose the server that the software interacts with, providing flexibility in the software's operations.
+
+#### Data Management:
+The software's data management is designed with security and efficiency in mind:
+##### File Acceptance:
+The software exclusively accepts .EDZ files, ensuring compatibility and uniformity in the data it processes.
+##### Data Encryption:
+All data transferred from the software to the server is securely encrypted, guaranteeing the confidentiality and integrity of the information during the transfer process. This robust security measure ensures that sensitive data remains protected as it travels to the server for further processing.
 
 ## 4. Features
 
