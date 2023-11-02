@@ -36,12 +36,12 @@ In this example the folder only contains one picture.
 
 In this example the folder contains the following six XML files:
 
-- [] EDS.Part.EPLANAuxiliaryPart.propertydefinition.xml      
-- [] EDS.Part.ItemDoesNotNeedDrill.propertydefinition.xml
-- [] EDS.Part.ItemDoesNotNeed3DMacro.propertydefinition.xml  
-- [] MURR.7000-88601-0000000.part.xml
-- [] EDS.Part.ItemDoesNotNeedCPP.propertydefinition.xml      
-- [] MURR.manufacturer.xml
+- EDS.Part.EPLANAuxiliaryPart.propertydefinition.xml      
+- EDS.Part.ItemDoesNotNeedDrill.propertydefinition.xml
+- EDS.Part.ItemDoesNotNeed3DMacro.propertydefinition.xml  
+- MURR.7000-88601-0000000.part.xml
+- EDS.Part.ItemDoesNotNeedCPP.propertydefinition.xml      
+- MURR.manufacturer.xml
 
 ### Example Folder With EMA Files
 
