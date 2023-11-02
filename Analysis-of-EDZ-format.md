@@ -26,12 +26,11 @@ This folder contains several EMA files that are used by the EPLAN Viewer to show
 ## Example EDZ File
 The following example can be found and downloaded [here](https://shop.murrelektronik.com/7000-88601-0000000/).
 
-###Example Folder With Pictures
+### Example Folder With Pictures
 In this example the folder only contains one picture.
 
-[Test](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/example_edz_file/MURR.7000-88601-0000000/items/picture/MURR/Connection-Technology/T-coupler/Signal/7000_88601_0000000.png)
+![Picture of Component](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/example_edz_file/MURR.7000-88601-0000000/items/picture/MURR/Connection-Technology/T-coupler/Signal/7000_88601_0000000.png)
+### Example Folder With XML Files
 
-###Example Folder With XML Files
-
-###Example Folder With EMA Files
+### Example Folder With EMA Files
 
