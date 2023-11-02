@@ -7,10 +7,13 @@
 | 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
 | 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
 | 0.5     | 02.11.2023  | Mustafa Sahin   | Add Product Environment                                                           |
+| 0.6     | 02.11.2023  | Mustafa Sahin   | Add Purpose                                                                       |
 
 
 
 ## Purpose
+
+The main goal of this project is to establish a clear and comprehensive set of requirements that govern the development and behavior of the software system. This document serves as a reference for developers, testers, and stakeholders, ensuring a shared understanding of the system's functional and non-functional requirements. It outlines the specific features, capabilities, and performance expectations of the software, including its ability to convert files, serving as a foundation for successful system design and implementation.
 
 ## Product Environment
 
