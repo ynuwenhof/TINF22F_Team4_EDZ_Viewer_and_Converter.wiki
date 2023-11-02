@@ -6,11 +6,16 @@
 | 0.2     | 01.11.2023  | Zhouyi Xu       | Add Product Requirements                                                          |
 | 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
 | 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
+| 0.5     | 02.11.2023  | Mustafa Sahin   | Add Product Environment                                                           |
+
 
 
 ## Purpose
 
 ## Product Environment
+
+The "EDZ Viewer and Converter" will be developed using Angular and will focus on two primary functions: unpacking EDZ files and presenting their contents in a user-friendly interface. This interface will display extracted images and specifications from the files.
+Additionally, the software will utilize a server to enable optional conversion of the files into the AASX format. The product environment will be tailored to support Angular development, file handling, and server communication, ensuring efficient processing of EDZ files and seamless user interaction.
 
 ## Use Cases
 
