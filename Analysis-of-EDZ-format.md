@@ -3,7 +3,8 @@
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
-| 1.0     | 02.11.2023  | Fabian Sigmund  | Add Analysis and Example EDZ                                                      |
+| 1.0     | 02.11.2023  | Fabian Sigmund  | Add Analysis                                                                      |
+| 1.1     | 02.11.2023  | Fabian Sigmund  | Example EDZ                                                                       |
 
 ---
 
