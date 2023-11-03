@@ -14,6 +14,7 @@
 | 0.6.5   | 03.11.2023  | Yannic Nuwenhof | Add logging technical concept                                                     |
 | 0.7.1   | 03.11.2023  | Yannic Nuwenhof | Add maintainability quality concept                                               |
 | 0.7.2   | 03.11.2023  | Yannic Nuwenhof | Add uptime quality concept                                                        |
+| 0.8     | 03.11.2023  | Yannic Nuwenhof | Add system design                                                                 |
 
 
 ## 1. Introduction
@@ -60,6 +61,18 @@ This layer serves as the user interface and is responsible for managing user int
 In this layer, the majority of complex business logic resides. It receives requests from the presentation layer and responds by returning the expected data. This data is then displayed in the user interface, with the execution layer handling data processing and transformation.
 
 ## 5. System Design 
+
+Our application is designed using a clear separation of concerns, adopting a frontend and backend architecture. This architectural approach distinguishes between the presentation layer and the execution layer, ensuring efficiency, maintainability, and flexibility.
+
+- **Frontend (Presentation Layer)**: The frontend component of our application is responsible for presenting the user interface, managing user interactions, and providing an intuitive and visually appealing experience. It focuses on the user experience, including elements like layout, design, and user interactions. Users interact directly with the frontend, making it the face of the application.
+
+- **Backend (Execution Layer)**: The backend, on the other hand, serves as the execution layer. It handles the core functionality of the application, such as data processing, business logic, and database interactions. This layer is responsible for ensuring data accuracy, security, and overall system functionality. It operates behind the scenes, processing requests from the frontend.
+
+To enable communication between the frontend and backend components, we have implemented a RESTful API (Representational State Transfer). This API allows the two layers to interact seamlessly by following the principles of REST, which are well-suited for distributed and scalable systems. 
+
+- **Data Format**: The data exchanged between the frontend and backend is typically formatted as JSON (JavaScript Object Notation). JSON is a lightweight and widely adopted format that is easy for both humans and machines to read and understand. It facilitates efficient data transfer and serialization, ensuring compatibility between the frontend and backend components.
+
+This architectural approach ensures that our application is well-structured, maintainable, and scalable. The separation of concerns between the frontend and backend allows for independent development and updates, while the REST API and JSON data format enable seamless and efficient communication between these components, resulting in a cohesive and responsive user experience.
 
 ## 6. Subsystem Specification
 
