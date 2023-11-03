@@ -25,7 +25,8 @@ This folder contains several XML files that describe the properties of the given
 ### Folder With EMA Files
 
 This folder contains several EMA files that are used by the EPLAN Viewer to show the internal parts of the component.
----
+
+
 ## Example EDZ File
 The following example can be found and downloaded [here](https://shop.murrelektronik.com/7000-88601-0000000/) or in this [GitHub repository](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/tree/main/example_edz_file/MURR.7000-88601-0000000/items).
 
