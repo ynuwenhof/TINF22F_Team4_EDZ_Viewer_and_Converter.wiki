@@ -13,6 +13,7 @@
 | 0.6.4   | 03.11.2023  | Yannic Nuwenhof | Add persistance technical concept                                                 |
 | 0.6.5   | 03.11.2023  | Yannic Nuwenhof | Add logging technical concept                                                     |
 | 0.7.1   | 03.11.2023  | Yannic Nuwenhof | Add maintainability quality concept                                               |
+| 0.7.2   | 03.11.2023  | Yannic Nuwenhof | Add uptime quality concept                                                        |
 
 
 ## 1. Introduction
@@ -43,6 +44,10 @@ This section describes the concepts for dealing with possible issues that arise 
 ### 3.1 Maintainability
 
 To streamline the development process and manage codebase complexity effectively, our project is structured in a way that divides it into multiple components. This architectural approach is instrumental in enhancing development efficiency and reducing the size and complexity of individual codebases.
+
+### 3.2 Uptime
+
+We prioritize and ensure the uptime of our service through the implementation of Docker concepts, specifically by utilizing the "restart-unless stopped" strategy. This approach is instrumental in automatically guaranteeing that the service remains operational, even in the event of unexpected issues or disruptions.
 
 ## 4. Architecture
 
