@@ -4,7 +4,7 @@
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
 | 0.2     | 02.11.2023  | Mustafa Sahin   | Add Introduction                                                                  |
-| 0.2     | 02.11.2023  | Mustafa Sahin   | Add Architecture                                                                  |
+| 0.3     | 02.11.2023  | Mustafa Sahin   | Add Architecture                                                                  |
 
 
 ## Introduction
