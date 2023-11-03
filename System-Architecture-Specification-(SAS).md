@@ -11,6 +11,7 @@
 | 0.6.2   | 03.11.2023  | Yannic Nuwenhof | Add testability technical concept                                                 |
 | 0.6.3   | 03.11.2023  | Yannic Nuwenhof | Add deployment technical concept                                                  |
 | 0.6.4   | 03.11.2023  | Yannic Nuwenhof | Add persistance technical concept                                                 |
+| 0.6.5   | 03.11.2023  | Yannic Nuwenhof | Add logging technical concept                                                     |
 
 
 ## 1. Introduction
@@ -73,3 +74,7 @@ The backend server is not exposed directly to the internet. Instead, it is deplo
 ### 7.4 Persistance
 
 Our backend server is designed to operate efficiently without the need to persist data between browser sessions. We follow a stateless architecture in which any data required to fulfill a request is readily available as read-only data on the server. This approach offers several benefits in terms of simplicity, scalability, and performance.
+
+### 7.5 Logging
+
+In our backend server application, we prioritize error logging as an essential component of our debugging and issue resolution process. Any errors that occur within the application are logged comprehensively to provide a valuable resource for debugging and addressing issues in the future.
