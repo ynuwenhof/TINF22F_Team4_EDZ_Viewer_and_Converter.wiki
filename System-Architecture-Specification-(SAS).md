@@ -10,6 +10,7 @@
 | 0.6.1   | 03.11.2023  | Yannic Nuwenhof | Add source code availability technical concept                                    |
 | 0.6.2   | 03.11.2023  | Yannic Nuwenhof | Add testability technical concept                                                 |
 | 0.6.3   | 03.11.2023  | Yannic Nuwenhof | Add deployment technical concept                                                  |
+| 0.6.4   | 03.11.2023  | Yannic Nuwenhof | Add persistance technical concept                                                 |
 
 
 ## 1. Introduction
@@ -68,3 +69,7 @@ This testing framework plays a pivotal role in our development process, as it sy
 The backend server of our system is designed to be highly scalable, secure, and flexible. To achieve this, we've chosen to build it within a Docker environment and deploy it in a Docker container. This containerization approach offers several advantages, including ease of deployment, efficient resource utilization, and simplified management.
 
 The backend server is not exposed directly to the internet. Instead, it is deployed behind a reverse proxy, which serves as a protective barrier between the server and external requests. 
+
+### 7.4 Persistance
+
+Our backend server is designed to operate efficiently without the need to persist data between browser sessions. We follow a stateless architecture in which any data required to fulfill a request is readily available as read-only data on the server. This approach offers several benefits in terms of simplicity, scalability, and performance.
