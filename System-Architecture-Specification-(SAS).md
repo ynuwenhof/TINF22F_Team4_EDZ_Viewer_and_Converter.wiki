@@ -7,6 +7,7 @@
 | 0.3     | 02.11.2023  | Mustafa Sahin   | Add Architecture                                                                  |
 | 0.4     | 02.11.2023  | Mustafa Sahin   | Add Software Environment                                                          |
 | 0.5     | 03.11.2023  | Yannic Nuwenhof | Add heading numbering                                                             |
+| 0.6.1   | 03.11.2023  | Yannic Nuwenhof | Add source code availability technical concept                                    |
 
 
 ## 1. Introduction
@@ -47,3 +48,9 @@ In this layer, the majority of complex business logic resides. It receives reque
 ## 6. Subsystem Specification
 
 ## 7. Technical Concepts
+
+### 7.1 Source code availability
+
+The source code for the EDZ viewer is exclusively available on the official GitHub repository. We maintain this repository to ensure that users have access to the most up-to-date and secure version of the software. This approach allows us to provide transparency, track changes, and facilitate community contributions and feedback.
+
+To access the source code for the EDZ viewer, please visit our official GitHub repository [here](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter)
