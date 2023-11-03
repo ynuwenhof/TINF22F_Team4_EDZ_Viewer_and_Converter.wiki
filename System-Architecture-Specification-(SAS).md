@@ -12,6 +12,7 @@
 | 0.6.3   | 03.11.2023  | Yannic Nuwenhof | Add deployment technical concept                                                  |
 | 0.6.4   | 03.11.2023  | Yannic Nuwenhof | Add persistance technical concept                                                 |
 | 0.6.5   | 03.11.2023  | Yannic Nuwenhof | Add logging technical concept                                                     |
+| 0.7.1   | 03.11.2023  | Yannic Nuwenhof | Add maintainability quality concept                                               |
 
 
 ## 1. Introduction
@@ -36,6 +37,12 @@ The backend operates as a server that is easily accessible through a REST API.
 Both the frontend and backend communicate seamlessly via the REST API.
 
 ## 3. Quality Concept
+
+This section describes the concepts for dealing with possible issues that arise during the development process and how to deal with them properly.
+
+### 3.1 Maintainability
+
+To streamline the development process and manage codebase complexity effectively, our project is structured in a way that divides it into multiple components. This architectural approach is instrumental in enhancing development efficiency and reducing the size and complexity of individual codebases.
 
 ## 4. Architecture
 
