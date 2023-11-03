@@ -9,6 +9,7 @@
 | 0.5     | 03.11.2023  | Yannic Nuwenhof | Add heading numbering                                                             |
 | 0.6.1   | 03.11.2023  | Yannic Nuwenhof | Add source code availability technical concept                                    |
 | 0.6.2   | 03.11.2023  | Yannic Nuwenhof | Add testability technical concept                                                 |
+| 0.6.3   | 03.11.2023  | Yannic Nuwenhof | Add deployment technical concept                                                  |
 
 
 ## 1. Introduction
@@ -61,3 +62,9 @@ To access the source code for the EDZ viewer, please visit our official GitHub r
 The software comprises a complex structure with various components and routines that work in tandem to deliver its intended functionality. To ensure the reliability and performance of the software, we employ a robust testing framework that rigorously assesses each aspect of the system.
 
 This testing framework plays a pivotal role in our development process, as it systematically evaluates the functionality of individual components, their interactions, and the software as a whole. Through a combination of unit tests, integration tests, and end-to-end tests, we validate that each piece of code performs as expected and is free from errors or unintended behavior.
+
+### 7.3 Deployment
+
+The backend server of our system is designed to be highly scalable, secure, and flexible. To achieve this, we've chosen to build it within a Docker environment and deploy it in a Docker container. This containerization approach offers several advantages, including ease of deployment, efficient resource utilization, and simplified management.
+
+The backend server is not exposed directly to the internet. Instead, it is deployed behind a reverse proxy, which serves as a protective barrier between the server and external requests. 
