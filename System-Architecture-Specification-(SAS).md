@@ -8,6 +8,7 @@
 | 0.4     | 02.11.2023  | Mustafa Sahin   | Add Software Environment                                                          |
 | 0.5     | 03.11.2023  | Yannic Nuwenhof | Add heading numbering                                                             |
 | 0.6.1   | 03.11.2023  | Yannic Nuwenhof | Add source code availability technical concept                                    |
+| 0.6.2   | 03.11.2023  | Yannic Nuwenhof | Add testability technical concept                                                 |
 
 
 ## 1. Introduction
@@ -54,3 +55,9 @@ In this layer, the majority of complex business logic resides. It receives reque
 The source code for the EDZ viewer is exclusively available on the official GitHub repository. We maintain this repository to ensure that users have access to the most up-to-date and secure version of the software. This approach allows us to provide transparency, track changes, and facilitate community contributions and feedback.
 
 To access the source code for the EDZ viewer, please visit our official GitHub repository [here](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter)
+
+### 7.2 Testability
+
+The software comprises a complex structure with various components and routines that work in tandem to deliver its intended functionality. To ensure the reliability and performance of the software, we employ a robust testing framework that rigorously assesses each aspect of the system.
+
+This testing framework plays a pivotal role in our development process, as it systematically evaluates the functionality of individual components, their interactions, and the software as a whole. Through a combination of unit tests, integration tests, and end-to-end tests, we validate that each piece of code performs as expected and is free from errors or unintended behavior.
