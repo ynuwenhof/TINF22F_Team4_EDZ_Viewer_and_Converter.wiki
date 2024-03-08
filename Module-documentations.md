@@ -3,6 +3,8 @@
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 08.03.2024  | Mustafa Sahin   | Create first draft                                                                |
+| 0.1     | 08.03.2024  | Mustafa Sahin   | Add MOD.01 SQLite                                                                 |
+| 0.1     | 08.03.2024  | Mustafa Sahin   | Add MOD.02 Node.JS / app.js                                                       |
 
 
 ---
@@ -40,6 +42,18 @@ The backend consists of 3 components:
 
 The reason for dividing the code into 3 files is for clarity. Thus, all functions related to the API are in `app.js`, for EDZ file processing in `file.js`, and for token usage in `token.js`.
 
+### app.js (REST API):
+Here, communication with the frontend is handled, and functions from other files are also utilized.
 
+#### POST `/api/post/file`:
+This interface is designed to send the EDZ file to the backend.  
+First, an entry is created in the SQLite table, which automatically returns an ID.  
+The file is then saved in the directory `./Files/{id}/File.edz`.  
+As a JSON response, the frontend receives a jwt-token valid for the file and all the information needed for the visualization of the file.
+
+#### GET `/api/get/file`:
+In this API, the token and the path of a file to be viewed are passed from the frontend.  
+First, it is checked whether the token is valid; if so, the associated ID is provided.  
+After authentication, the content of the requested file is returned as a response.
 
 ## MOD.03 Angular
