@@ -115,3 +115,5 @@ This information provides insight into how each component is represented and wha
 
 Through the deeper analysis and inspection of the EMA file, it was found that the information contained within is constructed in a way that makes it not easily interpretable, posing challenges in understanding its meaning. Despite research on the internet, no relevant information could be found. ChatGPT was also consulted as a tool for analysis, but it could not provide further insight to enable the graphical representation of the circuit diagrams.
 
+As the conclusion we will concentrate on the information contained in the XML files of the EDZ folder.
+
