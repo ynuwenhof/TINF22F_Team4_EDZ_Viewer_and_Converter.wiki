@@ -4,7 +4,8 @@
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
 | 1.0     | 02.11.2023  | Fabian Sigmund  | Add Analysis                                                                      |
-| 1.1     | 02.11.2023  | Fabian Sigmund  | Example EDZ                                                                       |
+| 1.1     | 02.11.2023  | Fabian Sigmund  | Add Example EDZ                                                                   |
+| 1.2     | 08.03.2024  | Zhouyi Xu       | Update Example EMA                                                                |
 
 ---
 
