@@ -27,6 +27,30 @@ This folder contains several XML files that describe the properties of the given
 
 This folder contains several EMA files that are used by the EPLAN Viewer to show the internal parts of the component.
 
+The EMA file mainly contains two types of elements at the top level: EplPxfDir and MacroVariant, with one EplPxfDir element and three MacroVariant elements. These elements indicate a structure typical of EPLAN PXF files, where various parts of a project or macros are organized. The MacroVariant elements could represent different variants or configurations of a macro, which is often used in EPLAN to define different versions or options of an electrical circuit diagram.
+
+In the examined MacroVariant element of the EMA file, there are several interesting elements that could be relevant for representing a circuit diagram:
+ESymLib elements (5 pieces): These elements could represent symbol libraries used in this macro. They contain attributes such as Name and ID, which could indicate specific symbols or component types.
+O76, O14, O6, O4 elements: These elements appear to represent specific objects or components within the circuit diagram, with their quantity and attributes varying:
+O76 (39 pieces): These elements contain a variety of attributes (e.g., A1, A3, A13 to A1435) that could describe specific properties or configurations of the components.
+O14 (1 piece), O6 (5 pieces), O4 (1 piece): These elements also contain different attributes that could be relevant for the configuration or behavior of the respective component.
+To graphically represent these elements in a circuit diagram, you would need to:
+Identify the symbol libraries (ESymLib) and understand which symbols represent which components.
+Analyze the objects (O76, O14, O6, O4) and translate their attributes into visual representations. The attributes could represent positions, connections, types, or other specific properties of electrical components.
+Create a mapping between the attributes (e.g., positions, types) and the graphical representation of the components (e.g., symbols, connection lines).
+
+The example of an O76 element shows a series of attributes and their values that contain specific information about a component within the circuit diagram. Here are some of the attributes and possible interpretations:
+Build: The version number, specified here as '15069'.
+A1: A unique identifier or reference for the object, in this case '76/126980'.
+A3, A13, A14, A1433, A1434, A1435: These attributes appear to represent states or configuration parameters, all set to '0', possibly indicating default values or inactive states.
+A1422, A1423: Values that are activated ('1') could indicate specific modes or functions that are enabled for this object.
+A1424: Describes the representation, specified here as 'Visible edges (DIN)', indicating a specific representation or standard.
+A1425: Contains a reference to 'DXF/DWG import', suggesting that this object may have been imported from a CAD file.
+A1426 - A1430: These values could represent dimensions, scales, or positions, with values such as '1000', '0', '-5', '0.5', and '-0'.
+This information provides insight into how each component is represented and what properties it has.
+
+Through the deeper analysis and inspection of the EMA file, it was found that the information contained within is constructed in a way that makes it not easily interpretable, posing challenges in understanding its meaning. Despite research on the internet, no relevant information could be found. ChatGPT was also consulted as a tool for analysis, but it could not provide further insight to enable the graphical representation of the circuit diagrams.
+
 
 ## Example EDZ File
 The following example can be found and downloaded [here](https://shop.murrelektronik.com/7000-88601-0000000/) or in this [GitHub repository](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/tree/main/example_edz_file/MURR.7000-88601-0000000/items).
