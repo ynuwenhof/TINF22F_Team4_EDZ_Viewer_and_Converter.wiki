@@ -3,8 +3,10 @@
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 08.03.2024  | Mustafa Sahin   | Create first draft                                                                |
-| 0.1     | 08.03.2024  | Mustafa Sahin   | Add MOD.01 SQLite                                                                 |
-| 0.1     | 08.03.2024  | Mustafa Sahin   | Add MOD.02 Node.JS / app.js                                                       |
+| 0.2     | 08.03.2024  | Mustafa Sahin   | Add MOD.01 SQLite                                                                 |
+| 0.3     | 08.03.2024  | Mustafa Sahin   | Add MOD.02 Node.JS / app.js                                                       |
+| 0.4     | 11.03.2024  | Mustafa Sahin   | Add MOD.02 Node.JS / token.js                                                       |
+
 
 
 ---
@@ -55,5 +57,24 @@ As a JSON response, the frontend receives a jwt-token valid for the file and all
 In this API, the token and the path of a file to be viewed are passed from the frontend.  
 First, it is checked whether the token is valid; if so, the associated ID is provided.  
 After authentication, the content of the requested file is returned as a response.
+
+#### GET `/api/get/convert`:
+This API is designed to convert the previously uploaded EDZ file into AASX format. The resulting file is then saved under `./Files/{id}/File.aasx`.
+
+#### GET `/api/get/downloadAASX`:
+This GET request allows downloading the AASX file, which is stored here: `./Files/{id}/File.aasx`.
+
+### token.js:
+
+The functions in `token.js` are used to generate and verify tokens.
+These functions ensure that one can only access the files they have uploaded.
+
+#### generateToken(fileID):
+This function generates a JWT token in which a `fileID` and an expiration date are stored. This `fileID` is created by SQLite's `AUTO_INCREMENT`.
+
+#### verifyToken(token):
+The verification of the JWT token is done by checking its validity and by decrypting the `fileID`. Through this `fileID`, it can be ensured that only individuals with the correct token can access the correct file.
+
+
 
 ## MOD.03 Angular
