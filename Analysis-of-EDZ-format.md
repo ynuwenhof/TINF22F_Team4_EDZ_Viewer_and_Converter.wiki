@@ -12,9 +12,9 @@
 ## Table of contents
 
 - [1. Analysis](#1-anaylsis)
+- [2. Example EDZ File](#1-example EDZ file)
 
-
-## Analysis
+## 1. Analysis
 
 The EDZ Format, which can be opened like an ordanary .zip file, contains three parts:
  - Folder with pictures
