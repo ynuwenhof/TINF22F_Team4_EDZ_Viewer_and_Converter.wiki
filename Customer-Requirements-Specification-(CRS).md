@@ -17,6 +17,7 @@
 | 0.10    | 20.10.2023  | Fabian Sigmund  | Add Features                                              |
 | 0.11    | 02.11.2023  | Mustafa Sahin   | Add Product Usage                                         |
 
+---
 
 ## Table of contents
 
@@ -27,8 +28,6 @@
 - [5. Product data](#5-product-data)
 - [6. Other Product Characteristics](#6-other-product-characteristics)
 - [7. User group](#7-user-group)
-
-
 
 ## 1. Goal
 
