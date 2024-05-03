@@ -9,6 +9,11 @@
 
 ---
 
+## Table of contents
+
+- [1. Analysis](#1-anaylsis)
+
+
 ## Analysis
 
 The EDZ Format, which can be opened like an ordanary .zip file, contains three parts:
