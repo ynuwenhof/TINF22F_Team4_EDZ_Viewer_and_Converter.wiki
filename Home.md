@@ -1,6 +1,13 @@
+## Changelog
+
+| Version | Date        | Author          | Comment                                                                           |
+|---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
+| 0.1     | 13.10.2023  | Fabian Sigmund  | Create first draft                                                                |
+| 1.0     | 03.05.2024  | Zhouyi Xu       | Update About                                                                      |
+
 ## About
 
-EDZ Viewer and Converter is a project about managing ////. The aim is to develop a concept and implementation ////. The project also involves identifying various usability concepts to improve the user-friendliness of the EDZ Viewer and Converter. [INSERT SOME MORE ABOUT IMPLEMENTATION].
+EDZ Viewer and Converter is a project about managing EDZ and AASX Files. The aim is to develop a concept and implementation of a EDZ Viewer and Converter. The project also involves identifying various usability concepts to improve the user-friendliness of the EDZ Viewer and Converter..
 
 This project was created as part of the "Software Engineering" course at Baden-Wuerttemberg Cooperative State University (DHBW) Stuttgart under the supervision of Markus Rentschler and Ivan Bogicevic.
 
