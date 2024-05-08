@@ -12,15 +12,42 @@
 
 ---
 
-This documentation outlines the architecture, components, and functionalities of the EZD to AASX conversion system. The project aims to provide a seamless solution for visualizing and converting EZD files to AASX format, ensuring efficiency, security, and reliability throughout the process. 
+This documentation outlines the architecture, components, and functionalities of the EDZ to AASX conversion system. The project aims to provide a seamless solution for visualizing and converting EDZ files to the AASX format. 
 
 ## System Overview
 
-The system comprises a web server backend written in Rust, utilizing MongoDB for data storage, and an Angular frontend. Dockerization enables easy deployment and scalability, while a reverse proxy ensures secure access to the backend. Various features such as denial of license violations, prevention of known vulnerabilities, and detailed logging enhance the system's robustness.
+The system is comprised of a web server backend written in Rust, utilizing MongoDB for data storage, and an Angular frontend for serving a client view. 
+The web backend and database are fully dockerized to ensure easy deployment and scalability, while a reverse proxy ensures secure access to the web backend. 
+
+## Project Security
+
+The project's security is managed through the configuration file "deny.toml". This file is integral to enforcing security measures and ensuring the integrity of the software ecosystem. Below is a brief overview of the security measures implemented through this configuration file:
+
+### License Violations
+
+The `[licenses]` section within "deny.toml" specifies the criteria for permissible software licenses. By defining allowed licenses and clarifying conditions for specific dependencies, the project ensures compliance with licensing requirements. Additionally, a confidence threshold is set to maintain a high level of certainty in identifying licenses, further mitigating the risk of inadvertent license violations.
+
+### Prevention of Known Vulnerabilities
+
+While not explicitly mentioned in the provided configutation file, "deny.toml" can also incorporate mechanisms for mitigating known vulnerabilities in dependencies. This involves integration with vulnerability databases.
+
+### Handling multiple Versions of Dependencies
+
+The [bans] section within "deny.toml" addresses the management of multiple versions of dependencies within the project. Specifically, the parameter multiple-versions is set to "allow", indicating the project's approach to dealing with the coexistence of different versions of the same dependency.
+
+## Docker
+
+The "docker-compose.yml" file manages the deployment of the two web server backend databases services called "rplan" and "mongo". 
+
+Data persistence is ensured through the utilization of Docker volumes. Specifically:
+
+The rplan service mounts the rplan-data volume to persist its data at /data.
+The mongo service utilizes volumes (rplan-mongo-data and rplan-mongo-config) to persist MongoDB data and configuration files respectively.
+These volumes ensure that the data generated and consumed by the services persists beyond the lifecycle of individual containers, enhancing reliability and facilitating data management within the Docker environment.
 
 ## Rust Backend
 
-The Rust backend serves as the core component of the system, handling file parsing, analysis, and database operations. It persists files to disk to prevent data loss during container restarts and utilizes environment variables or command-line arguments for configuration. The backend incorporates a tracing layer for detailed logging of server operations, including request paths, methods, and errors. Analyzer threads manage the processing of EDZ files, with the ability to adjust the thread count based on workload.
+The Rust backend serves as the core component of the system, handling file parsing, analysis, and database operations. The backend incorporates a tracing layer for detailed logging of server operations, including request paths, methods, and errors. Analyzer threads manage the processing of EDZ files, with the ability to adjust the thread count based on workload. In cases where all threads are actively processing, new EDZ files are queued for processing.
 
 ## MongoDB Database
 
@@ -47,8 +74,3 @@ Provided API routes are:
 6. Error Handling: Invalid EDZ files are logged as failed, and users are notified accordingly.
 7. Database Insertion: Valid files are parsed and inserted into the MongoDB database within a transaction.
 8. Transaction Handling: Any failure during the insertion process results in transaction rollback, maintaining database integrity.
-
-
-### token
-
-
