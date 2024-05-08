@@ -57,3 +57,7 @@ The costs are divided in several categories:
 
 ## Offer
 A 20% profit margin is not only essential for business viability but also for the ability to deliver projects successfully and meet client needs in a dynamic environment. It allows us to manage risks, invest in innovation, and ensure client satisfaction throughout the project's lifecycle. Thus our initial price offer will be at **104,400€**.
+
+## Timeframe
+This is the initail estimated timeframe
+![Alt text](wiki_pics/ProjectTimeFrame.png)
