@@ -8,7 +8,7 @@
 | 0.4     | 27.04.2024  | Zhouyi Xu       | Add MongoDB Database                                                              |
 | 0.5     | 27.04.2024  | Zhouyi Xu       | Add Angular Frontend                                                              |
 | 0.6     | 27.04.2024  | Zhouyi Xu       | Add File Submission and Analysis Workflow                                         |
-| 0.6     | 08.05.2024  | Zhouyi Xu       | Add Project Security and Docker                                                   |
+| 0.7     | 08.05.2024  | Zhouyi Xu       | Add Project Security and Docker                                                   |
 
 
 ---
