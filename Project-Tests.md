@@ -6,68 +6,68 @@
 | 0.2     | 08.03.2024  | Mustafa Sahin   | Add test cases with results                                                       |
 
 
-# Dokumentation der Testfälle
+# Test Case Documentation
 
-## Einleitung
-Diese Dokumentation beschreibt die durchgeführten Testfälle für das Projekt, welches die Implementierung eines Viewers für EDZ-Dateien und deren Konvertierung in AASX-Dateien umfasst. Es wurden vier Testfälle entworfen und erfolgreich durchgeführt.
+## Introduction
+This documentation details the test cases conducted for the project, which involves the implementation of a viewer for EDZ files and their conversion into AASX files. Four test cases were designed and successfully executed.
 
-## Testfälle
+## Test Cases
 
-### Testfall 1: Hochladen von EDZ-Dateien
+### Test Case 1: Uploading EDZ Files
 
-**Ziel**: Testen des Hochladens von acht korrekten EDZ-Dateien über das Frontend.
+**Objective**: To test the uploading of eight correct EDZ files via the frontend.
 
-**Prozedur**:
-1. Manuelles Hochladen von acht verschiedenen EDZ-Dateien über das Frontend.
-2. Überprüfung der Rückmeldung vom Backend.
+**Procedure**:
+1. Manually upload eight different EDZ files through the frontend.
+2. Check for backend response for each file upload.
 
-**Erwartetes Ergebnis**:
-- Für jede hochgeladene Datei sendet das Backend eine Bestätigung `completed`.
-- Alle Dateien werden erfolgreich ohne Fehler hochgeladen.
+**Expected Result**:
+- The backend should confirm each uploaded file with a `completed` status.
+- All files are successfully uploaded without any errors.
 
-**Ergebnis**:
-- Bestätigt, dass alle acht EDZ-Dateien erfolgreich hochgeladen und vom Backend als `completed` markiert wurden.
+**Outcome**:
+- Confirmed that all eight EDZ files were successfully uploaded and marked as `completed` by the backend.
 
-### Testfall 2: Anzeige im Viewer
+### Test Case 2: Viewer Display
 
-**Ziel**: Überprüfung der korrekten Darstellung der EDZ-Dateien im Viewer.
+**Objective**: To verify the correct display of EDZ files in the viewer.
 
-**Prozedur**:
-1. Öffnen des Viewers im Frontend.
-2. Manuelle Überprüfung der Attribute der EDZ-Dateien, basierend auf den XML-Teilen der Dateien.
+**Procedure**:
+1. Open the viewer in the frontend.
+2. Manually verify the attributes of the EDZ files based on the XML parts of the files.
 
-**Erwartetes Ergebnis**:
-- Der Viewer zeigt alle Dateien korrekt an.
-- Die Attribute stimmen mit denen in den EDZ XML-Parts überein.
+**Expected Result**:
+- The viewer correctly displays all files.
+- Attributes match those in the EDZ XML parts.
 
-**Ergebnis**:
-- Bestätigt, dass der Viewer alle acht Dateien richtig anzeigt und die Attribute korrekt dargestellt werden.
+**Outcome**:
+- Confirmed that the viewer correctly displays all eight files and the attributes are accurately represented.
 
-### Testfall 3: Konvertierung in AASX und Anzeige in AASX-Explorer
+### Test Case 3: Conversion to AASX and Display in AASX-Explorer
 
-**Ziel**: Testen der Konvertierung von EDZ-Dateien in AASX-Dateien und deren korrekte Anzeige im AASX-Explorer.
+**Objective**: To test the conversion of EDZ files into AASX files and their correct display in AASX-Explorer.
 
-**Prozedur**:
-1. Konvertierung der acht EDZ-Dateien in AASX-Dateien.
-2. Öffnen und Überprüfen der AASX-Dateien im AASX-Explorer.
+**Procedure**:
+1. Convert the eight EDZ files into AASX files.
+2. Open and inspect the AASX files in AASX-Explorer.
 
-**Erwartetes Ergebnis**:
-- Die Konvertierung wird erfolgreich abgeschlossen, und jede Datei wird als `completed` markiert.
-- Die AASX-Dateien werden im AASX-Explorer korrekt angezeigt, ohne Fehlermeldungen und mit den richtigen Properties und Submodulen.
+**Expected Result**:
+- The conversion completes successfully, and each file is marked as `completed`.
+- AASX files are correctly displayed in AASX-Explorer without any error messages and with the correct properties and submodules.
 
-**Ergebnis**:
-- Bestätigt, dass alle acht konvertierten AASX-Dateien im AASX-Explorer richtig angezeigt werden.
+**Outcome**:
+- Confirmed that all eight converted AASX files are correctly displayed in AASX-Explorer.
 
-### Testfall 4: Erkennung fehlerhafter EDZ-Dateien
+### Test Case 4: Detection of Faulty EDZ Files
 
-**Ziel**: Überprüfen der Fehlererkennung durch das Backend bei der Übermittlung einer fehlerhaften EDZ-Datei.
+**Objective**: To check the backend's error detection when submitting a faulty EDZ file.
 
-**Prozedur**:
-1. Hochladen einer fehlerhaften EDZ-Datei über das Frontend.
-2. Überprüfung der Rückmeldung vom Backend.
+**Procedure**:
+1. Upload a faulty EDZ file via the frontend.
+2. Check for the backend's response.
 
-**Erwartetes Ergebnis**:
-- Das Backend erkennt die fehlerhafte Datei und gibt eine Fehlermeldung `failed` zurück.
+**Expected Result**:
+- The backend recognizes the faulty file and returns a `failed` status.
 
-**Ergebnis**:
-- Bestätigt, dass das Backend die fehlerhafte EDZ-Datei korrekt erkannt und als `failed` markiert hat.
+**Outcome**:
+- Confirmed that the backend correctly identified the faulty EDZ file and marked it as `failed`.
