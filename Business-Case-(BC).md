@@ -60,4 +60,4 @@ A 20% profit margin is not only essential for business viability but also for th
 
 ## Timeframe
 This is the initail estimated timeframe
-![Alt text](wiki_pics/ProjectTimeFrame.png)
+![Alt text](https://github.com/ynuwenhof/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/wiki_pics/ProjectTimeFrame.png)
