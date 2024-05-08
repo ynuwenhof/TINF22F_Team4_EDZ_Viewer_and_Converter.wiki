@@ -8,12 +8,6 @@
 | 1.2     | 08.03.2024  | Zhouyi Xu & Mustafa Sahin       | Update Example EMA                                                |
 
 ---
-
-## Table of contents
-
-- [1. Analysis](#1-anaylsis)
-- [2. Example EDZ File](#2-example-edz-file)
-
 ## 1. Analysis
 
 The EDZ Format, which can be opened like an ordanary .zip file, contains three parts:
