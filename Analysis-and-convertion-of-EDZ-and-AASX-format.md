@@ -7,6 +7,7 @@
 | 1.1     | 02.11.2023  | Mustafa Sahin   | Add Example EDZ                                                                   |
 | 1.2     | 08.03.2024  | Mustafa Sahin   | Update Example EMA                                                                |
 | 1.3     | 16.05.2024  | Mustafa Sahin   | Add draft for AASX                                                                |
+| 1.4     | 16.05.2024  | Mustafa Sahin   | Add Analysis for AASX                                                             |
 
 ---
 ## 1. Analysis
@@ -31,6 +32,26 @@ This folder contains several XML files that describe the properties of the given
 This folder contains several EMA files that are used by the EPLAN Viewer to show the internal parts of the component.
 
 ### 1.2 AASX
+
+#### Example Folder With Pictures
+
+The AASX data format consists of the following composition:
+
+Example Folder With Pictures ![image](https://github.com/ynuwenhof/TINF22F_Team4_EDZ_Viewer_and_Converter/assets/110818882/2e60c20a-12c2-4509-8701-8960f014049e)
+
+The file contains several images/documents, XML, and RELS files that visualize and describe the AASX file and its parts.
+
+##### Images/Documents
+
+The images visualize the individual parts of the AAS file component. The documents display technical data sheets. The images and documents are all located in the AASX folder, some of which are under aasx/Nameplate; these images are markings or certificates for the item.
+
+##### RELS
+
+The RELS files contain the individual paths to the files in the parent folders with their path, type, and an ID. These are located in each folder under the folder named rels with .rels extension.
+
+##### XML
+
+The XML file is located in the remaining folder of the AASX folder. It contains properties and submodules that detail the ordered properties of the parts. Understanding this is important for the function of the converter.
 
 
 ## 2. Example
