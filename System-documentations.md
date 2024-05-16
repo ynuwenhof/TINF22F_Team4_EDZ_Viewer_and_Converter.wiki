@@ -2,7 +2,7 @@
 
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
-| 0.1     | 08.03.2024  | Mustafa Sahin   | Create first draft                                                                |
+| 0.1     | 08.03.2024  | Zhouyi Xu       | Create first draft                                                                |
 | 0.2     | 27.04.2024  | Zhouyi Xu       | Add System Overview                                                               |
 | 0.3     | 27.04.2024  | Zhouyi Xu       | Add Rust Backend                                                                  |
 | 0.4     | 27.04.2024  | Zhouyi Xu       | Add MongoDB Database                                                              |
