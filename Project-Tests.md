@@ -2,8 +2,8 @@
 
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
-| 0.1     | 08.03.2024  | Zhouyi Xu       | Create first draft                                                                |
-| 0.2     | 08.03.2024  | Mustafa Sahin   | Add test cases with results                                                       |
+| 0.1     | 08.03.2024  | Mohammad Alomari| Create first draft                                                                |
+| 0.2     | 08.03.2024  | Mohammad Alomari| Add test cases with results                                                       |
 
 
 # Test Case Documentation
