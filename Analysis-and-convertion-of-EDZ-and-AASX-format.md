@@ -6,37 +6,46 @@
 | 1.0     | 02.11.2023  | Mustafa Sahin   | Add Analysis                                                                      |
 | 1.1     | 02.11.2023  | Mustafa Sahin   | Add Example EDZ                                                                   |
 | 1.2     | 08.03.2024  | Mustafa Sahin   | Update Example EMA                                                                |
+| 1.3     | 16.05.2024  | Mustafa Sahin   | Add draft for AASX                                                                |
 
 ---
 ## 1. Analysis
+
+### 1.1 EDZ
 
 The EDZ Format, which can be opened like an ordanary .zip file, contains three parts:
  - Folder with pictures
  - Folder with XML files
  - Folder with EMA files
 
-### Folder With Pictures
+#### Folder With Pictures
 
 This folder contains one or more pictures of the component.
 
-### Folder With XML Files
+#### Folder With XML Files
 
 This folder contains several XML files that describe the properties of the given component.
 
-### Folder With EMA Files
+#### Folder With EMA Files
 
 This folder contains several EMA files that are used by the EPLAN Viewer to show the internal parts of the component.
 
-## 2. Example EDZ File
+### 1.2 AASX
+
+
+## 2. Example
+
+### 2.1 EDZ
+
 The following example can be found and downloaded [here](https://shop.murrelektronik.com/7000-88601-0000000/) or in this [GitHub repository](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/tree/main/example_edz_file/MURR.7000-88601-0000000/items).
 
 
-### Example Folder With Pictures
+#### Example Folder With Pictures
 In this example the folder only contains one picture.
 
 ![Picture of Component](https://github.com/FabianSig/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/example_edz_file/MURR.7000-88601-0000000/items/picture/MURR/Connection-Technology/T-coupler/Signal/7000_88601_0000000.png)
 
-### Example Folder With XML Files
+#### Example Folder With XML Files
 
 In this example the folder contains the following six XML files:
 
@@ -58,7 +67,7 @@ The EDS.Part.EPLANAuxiliaryPart.propertydefinition.xml contains e. g. the follow
 
 
 
-### Example Folder With EMA Files
+#### Example Folder With EMA Files
 
 In this example the folder contains the following two EMA files:
 
@@ -116,3 +125,9 @@ Through the deeper analysis and inspection of the EMA file, it was found that th
 
 As the conclusion we will concentrate on the information contained in the XML files of the EDZ folder.
 
+
+## 3. Conversion EDZ to AASX
+
+### Template AAS File
+
+### Conversion Table
