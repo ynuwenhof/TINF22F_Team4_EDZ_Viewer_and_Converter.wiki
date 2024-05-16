@@ -2,10 +2,10 @@
 
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
-| 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
-| 1.0     | 02.11.2023  | Fabian Sigmund  | Add Analysis                                                                      |
-| 1.1     | 02.11.2023  | Fabian Sigmund  | Add Example EDZ                                                                   |
-| 1.2     | 08.03.2024  | Zhouyi Xu & Mustafa Sahin       | Update Example EMA                                                |
+| 0.1     | 01.11.2023  | Mustafa Sahin   | Create first draft                                                                |
+| 1.0     | 02.11.2023  | Mustafa Sahin   | Add Analysis                                                                      |
+| 1.1     | 02.11.2023  | Mustafa Sahin   | Add Example EDZ                                                                   |
+| 1.2     | 08.03.2024  | Mustafa Sahin   | Update Example EMA                                                                |
 
 ---
 ## 1. Analysis
