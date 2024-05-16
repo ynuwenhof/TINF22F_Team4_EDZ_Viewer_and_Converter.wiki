@@ -2,13 +2,14 @@
 
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
-| 0.1     | 13.10.2023  | Yannic Nuwenhof | Create first draft                                                                |
+| 0.1     | 13.10.2023  | Rico Scholz     | Create first draft                                                                |
 | 0.2     | 19.10.2023  | Rico Scholz     | Add costs                                                                         |
 | 0.3     | 19.10.2023  | Rico Scholz     | Add offer                                                                         |
-| 0.4     | 19.10.2023  | Zhouyi Xu       | Add purpose and Scope                                                             |
-| 0.5     | 19.10.2023  | Zhouyi Xu       | Add value for the customer                                                        |
-| 0.6     | 19.10.2023  | Zhouyi Xu       | Add expected restrictions and risks                                               |
-| 0.7     | 20.10.2023  | Zhouyi Xu       | Add changelog                                                                     |
+| 0.4     | 19.10.2023  | Rico Scholz     | Add purpose and Scope                                                             |
+| 0.5     | 19.10.2023  | Rico Scholz     | Add value for the customer                                                        |
+| 0.6     | 19.10.2023  | Rico Scholz     | Add expected restrictions and risks                                               |
+| 0.7     | 20.10.2023  | Rico Scholz     | Add changelog                                                                     |
+| 0.8     | 20.10.2023  | Rico Scholz     | Add timeframe                                                                     |
 
 ## Purpose and Scope
 The EDZ Viewer and Converter is driven by a dual purpose: to enhance the usability of proprietary EDZ file formats used in ECAD component models within the EPLAN ecosystem and to facilitate the transition to the AASX format, aligning with the evolving Industry 4.0 standards. The project's scope includes the development of a user-friendly EDZ Viewer, comprehensive concept development, and implementation. Notably, it will also feature a vital EDZ to AASX conversion capability, enabling compatibility with the emerging industry standard. To ensure quality and usability, the project will undergo tests and include a documentation. Overall, it plays a crucial role in advancing ECAD component model management and contributing to the broader industry-wide shift towards Industry 4.0 compliance.
