@@ -8,6 +8,7 @@
 | 1.2     | 08.03.2024  | Mustafa Sahin   | Update Example EMA                                                                |
 | 1.3     | 16.05.2024  | Mustafa Sahin   | Add draft for AASX                                                                |
 | 1.4     | 16.05.2024  | Mustafa Sahin   | Add Analysis for AASX                                                             |
+| 1.5     | 16.05.2024  | Mustafa Sahin   | Add Conversion explanation                                                        |
 
 ---
 ## 1. Analysis
@@ -146,9 +147,20 @@ Through the deeper analysis and inspection of the EMA file, it was found that th
 
 As the conclusion we will concentrate on the information contained in the XML files of the EDZ folder.
 
-
 ## 3. Conversion EDZ to AASX
 
-### Template AAS File
-
 ### Conversion Table
+
+No specific conversion table was required, as all XML files from the EDZ were converted in the following manner:
+Individual files were imported as submodels. (XML File Name -> Submodel Name)
+The XML files were processed recursively:
+Each XML element was loaded as a `submodelCollection` (e.g., `<xyz ....>...</xyz>` -> `submodelCollection` named xyz).
+Attributes of each element were loaded as properties into the `submodelCollection` (e.g., `<xyz attribute1="a1" ...>...</xyz>` -> property named attribute1 with value a1).
+
+This process is recursively applied through all child elements until all individual XML files are processed.
+
+Each submodel must have an ID, which is referenced higher up in the XML file under `SubmodelRefs`. The ID is selectable and must match in both the references and submodels.
+
+This entire structure is then loaded into an empty template XML file that initially contains no submodels.
+
+You can find the template XML file [here](https://github.com/ynuwenhof/TINF22F_Team4_EDZ_Viewer_and_Converter/blob/main/assets/template.aasx).
