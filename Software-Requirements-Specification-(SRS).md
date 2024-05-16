@@ -6,8 +6,8 @@
 | 0.2     | 01.11.2023  | Zhouyi Xu       | Add Product Requirements                                                          |
 | 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
 | 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
-| 0.5     | 02.11.2023  | Mustafa Sahin   | Add Product Environment                                                           |
-| 0.6     | 02.11.2023  | Mustafa Sahin   | Add Purpose                                                                       |
+| 0.5     | 02.11.2023  | Zhouyi Xu       | Add Product Environment                                                           |
+| 0.6     | 02.11.2023  | Zhouyi Xu       | Add Purpose                                                                       |
 | 0.7     | 03.11.2023  | Zhouyi Xu       | Remove Analysis of Existing Solutions                                             |
 
 
