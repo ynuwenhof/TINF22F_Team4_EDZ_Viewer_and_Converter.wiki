@@ -152,14 +152,14 @@ As the conclusion we will concentrate on the information contained in the XML fi
 ### Conversion Table
 
 No specific conversion table was required, as all XML files from the EDZ were converted in the following manner:
-Individual files were imported as submodels. (XML File Name -> Submodel Name)
+Individual files were imported as `Submodels`. (XML File Name -> Submodel Name)
 The XML files were processed recursively:
 Each XML element was loaded as a `submodelCollection` (e.g., `<xyz ....>...</xyz>` -> `submodelCollection` named xyz).
-Attributes of each element were loaded as properties into the `submodelCollection` (e.g., `<xyz attribute1="a1" ...>...</xyz>` -> property named attribute1 with value a1).
+Attributes of each element were loaded as `properties` into the `submodelCollection` (e.g., `<xyz attribute1="a1" ...>...</xyz>` -> property named attribute1 with value a1).
 
 This process is recursively applied through all child elements until all individual XML files are processed.
 
-Each submodel must have an ID, which is referenced higher up in the XML file under `SubmodelRefs`. The ID is selectable and must match in both the references and submodels.
+Each `Submodel` must have an ID, which is referenced higher up in the XML file under `SubmodelRefs`. The ID is selectable and must match in both the references and `Submodels`.
 
 This entire structure is then loaded into an empty template XML file that initially contains no submodels.
 
