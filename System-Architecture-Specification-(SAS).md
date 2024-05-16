@@ -2,10 +2,10 @@
 
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
-| 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
-| 0.2     | 02.11.2023  | Mustafa Sahin   | Add Introduction                                                                  |
-| 0.3     | 02.11.2023  | Mustafa Sahin   | Add Architecture                                                                  |
-| 0.4     | 02.11.2023  | Mustafa Sahin   | Add Software Environment                                                          |
+| 0.1     | 01.11.2023  | Yannic Nuwenhof | Create first draft                                                                |
+| 0.2     | 02.11.2023  | Yannic Nuwenhof | Add Introduction                                                                  |
+| 0.3     | 02.11.2023  | Yannic Nuwenhof | Add Architecture                                                                  |
+| 0.4     | 02.11.2023  | Yannic Nuwenhof | Add Software Environment                                                          |
 | 0.5     | 03.11.2023  | Yannic Nuwenhof | Add heading numbering                                                             |
 | 0.6.1   | 03.11.2023  | Yannic Nuwenhof | Add source code availability technical concept                                    |
 | 0.6.2   | 03.11.2023  | Yannic Nuwenhof | Add testability technical concept                                                 |
