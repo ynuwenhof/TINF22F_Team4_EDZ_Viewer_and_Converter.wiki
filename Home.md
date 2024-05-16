@@ -22,6 +22,10 @@ The aim of this project is to develop an EDZ Viewer and Converter that allows th
 5. Creation of an Informative Online User Documentation
 6. Hosting of Functionality within the Github Project
 
+## Presentation
+
+[Presentation.pdf](https://github.com/ynuwenhof/TINF22F_Team4_EDZ_Viewer_and_Converter/files/15339695/Presentation.pdf)
+
 ## Design and Software development by
 
 - Mohammad Alomari
