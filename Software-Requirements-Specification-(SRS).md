@@ -70,5 +70,3 @@ The application aims for immediate responsiveness to user actions. It targets a 
 ### Compatibility
 
 The application should run smoothly on any browser without requiring additional installations.
-
-## Data Model
