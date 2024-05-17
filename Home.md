@@ -5,6 +5,8 @@
 | 0.1     | 13.10.2023  | Fabian Sigmund  | Create first draft                                                                |
 | 1.0     | 03.05.2024  | Zhouyi Xu       | Update About                                                                      |
 
+Link to our Project: [EDZ to AASX Converter](https://rplan.tethy.xyz/upload)
+
 ## About
 
 EDZ Viewer and Converter is a project about managing EDZ and AASX Files. The aim is to develop a concept and implementation of a EDZ Viewer and Converter. The project also involves identifying various usability concepts to improve the user-friendliness of the EDZ Viewer and Converter.
