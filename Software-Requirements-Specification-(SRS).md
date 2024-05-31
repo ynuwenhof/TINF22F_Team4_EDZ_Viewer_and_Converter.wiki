@@ -82,3 +82,25 @@ The application aims for immediate responsiveness to user actions. It targets a 
 ### Compatibility
 
 The application should run smoothly on any browser without requiring additional installations.
+
+## Acceptance Criteria
+
+The Application should be considered acceptable when all functional and non-functional requirements are met and all use cases are covered.
+
+### Converting EDZ Files to AASX Format
+1. **Successful Conversion**: When a valid EDZ file is uploaded, the system must successfully convert it to the AASX format.
+2. **Error Handling**: If the conversion fails for any reason, the system must display an appropriate error message to the user.
+3. **Integrity Check**: The converted AASX file must maintain the integrity and structure of the original EDZ file.
+4. **Performance**: The conversion process should be optimized for speed, aiming to complete within a reasonable time frame.
+
+### Viewing and Exploring EDZ File Structure
+1. **File Unpacking**: Upon importing a valid EDZ file, the system must unpack and display its contents accurately.
+2. **Content Display**: The system must present the images, specifications, and other data in a clear and readable format.
+3. **Navigation**: Users must be able to easily navigate through the unpacked contents of the EDZ file.
+4. **Usability**: The interface should be intuitive and user-friendly, requiring no prior training for users to understand how to explore the file structure.
+
+### Downloading AASX Files
+1. **Download Availability**: After successful conversion, the AASX file must be available for download.
+2. **Download**: The system must provide a clear and functional download option for the AASX file.
+3. **Notification**: The user must be notified that the AASX file is ready for download.
+4. **File Integrity**: The downloaded AASX file must be identical to the converted file in terms of structure and content.
