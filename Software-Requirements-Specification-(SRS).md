@@ -3,7 +3,7 @@
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
-| 0.2     | 01.11.2023  | Zhouyi Xu       | Add Product Requirements                                                          |
+| 0.2     | 01.11.2023  | Zhouyi Xu       | Add Functional Requirements                                                       |
 | 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
 | 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
 | 0.5     | 02.11.2023  | Zhouyi Xu       | Add Product Environment                                                           |
@@ -21,7 +21,21 @@ The main goal of this project is to establish a clear and comprehensive set of r
 The "EDZ Viewer and Converter" will be developed using Angular and will focus on two primary functions: unpacking EDZ files and presenting their contents in a user-friendly interface. This interface will display extracted images and specifications from the files.
 Additionally, the software will utilize a server to enable optional conversion of the files into the AASX format. The product environment will be tailored to support Angular development, file handling, and server communication, ensuring efficient processing of EDZ files and seamless user interaction.
 
-## Product Requirements 
+## Use Cases
+
+### Converting EDZ files to AASX format
+
+Users should be able to convert EDZ files into the AASX format. The conversation should ensure that the resulting AASX files maintain the integrity and structure of the original EDZ files.
+
+### Viewing and exploring EDZ file structure
+
+Users should be able to view and explore the detailed structure of EDZ files. Upon importing an EDZ file, the system unpacks its contents and presents them in a user-friendly interface and file explorer. This includes displaying images, specifications, and other relevant data in an organized and readable manner, enabling users to thoroughly examine the file's structure and content.
+
+### Downloading AASX file
+
+Users should be able to download the converted AASX files directly through the application. This feature ensures that users have easy access to the converted files for further use.
+
+## Functional Requirements 
 
 ### Default landing page
 
