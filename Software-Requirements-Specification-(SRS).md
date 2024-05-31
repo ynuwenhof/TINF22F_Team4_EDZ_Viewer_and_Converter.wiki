@@ -3,12 +3,14 @@
 | Version | Date        | Author          | Comment                                                                           |
 |---------|-------------|-----------------|-----------------------------------------------------------------------------------| 
 | 0.1     | 01.11.2023  | Zhouyi Xu       | Create first draft                                                                |
-| 0.2     | 01.11.2023  | Zhouyi Xu       | Add Functional Requirements                                                       |
-| 0.3     | 01.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
-| 0.4     | 01.11.2023  | Zhouyi Xu       | Add Analysis of Existing Solutions                                                |
-| 0.5     | 02.11.2023  | Zhouyi Xu       | Add Product Environment                                                           |
-| 0.6     | 02.11.2023  | Zhouyi Xu       | Add Purpose                                                                       |
-| 0.7     | 03.11.2023  | Zhouyi Xu       | Remove Analysis of Existing Solutions                                             |
+| 0.2     | 01.11.2023  | Zhouyi Xu       | Add Purpose                                                                       |
+| 0.3     | 01.11.2023  | Zhouyi Xu       | Add Product Environment                                                           |
+| 0.4     | 01.11.2023  | Zhouyi Xu       | Add Use Cases                                                                     |
+| 0.5     | 02.11.2023  | Zhouyi Xu       | Add Functional Requirements                                                       |
+| 0.6     | 02.11.2023  | Zhouyi Xu       | Add Non-functional Requirements                                                   |
+| 0.7     | 02.11.2023  | Zhouyi Xu       | Add Acceptance Criteria                                                           |
+
+
 
 
 
